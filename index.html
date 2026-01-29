@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wavelength Calculator - Frequency, Energy & Wave Converter</title>
+  <meta name="description" content="Free wavelength calculator: convert frequency to wavelength, calculate de Broglie wavelength, photon energy, sound waves, antenna length, and wavenumber.">
+  <link rel="canonical" href="https://wavelengthcalculator.org/">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="/assets/images/favicon/favicon-192x192.png">
+  <meta property="og:title" content="Wavelength Calculator - Frequency, Energy & Wave Converter">
+  <meta property="og:description" content="Free wavelength calculator: convert frequency to wavelength, calculate de Broglie wavelength, photon energy, sound waves, antenna length, and wavenumber.">
+  <meta property="og:image" content="https://wavelengthcalculator.org/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://wavelengthcalculator.org/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://wavelengthcalculator.org/#website",
+        "name": "Wavelength Calculator",
+        "url": "https://wavelengthcalculator.org/",
+        "description": "Free wavelength calculator for converting frequency to wavelength, calculating de Broglie wavelength, photon energy, sound waves, antenna length, and wavenumber.",
+        "publisher": {"@id": "https://wavelengthcalculator.org/#organization"},
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://wavelengthcalculator.org/blog/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://wavelengthcalculator.org/#organization",
+        "name": "Wavelength Calculator",
+        "url": "https://wavelengthcalculator.org/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://wavelengthcalculator.org/assets/images/favicon/favicon-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Free online physics calculator for wavelength, frequency, energy, de Broglie wavelength, sound waves, antenna length, and wavenumber conversions.",
+        "sameAs": []
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://wavelengthcalculator.org/#webapp",
+        "name": "Wavelength Calculator",
+        "description": "Calculate wavelength, frequency, energy, and more. Convert between units for electromagnetic waves, sound waves, de Broglie matter waves, and antennas.",
+        "url": "https://wavelengthcalculator.org/",
+        "applicationCategory": "CalculatorApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "softwareVersion": "1.0",
+        "datePublished": "2025-01-01",
+        "dateModified": "2026-01-28",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Wave basics calculator using λ = v/f",
+          "De Broglie wavelength calculator for electrons, protons, and custom particles",
+          "Photon energy to wavelength converter using E = hc/λ",
+          "Sound wavelength calculator for air, water, and steel",
+          "Antenna length calculator with velocity factor adjustment",
+          "Wavenumber to wavelength converter for spectroscopy",
+          "Electromagnetic spectrum classification",
+          "Visible light color identification",
+          "Musical note identification for sound frequencies"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://wavelengthcalculator.org/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://wavelengthcalculator.org/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://wavelengthcalculator.org/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the wavelength formula?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The wavelength formula is λ = v/f, where λ (lambda) is wavelength in meters, v is wave speed in m/s, and f is frequency in Hz. For electromagnetic waves like light, this becomes λ = c/f where c is the speed of light (299,792,458 m/s). This fundamental relationship shows that wavelength and frequency are inversely proportional—higher frequencies have shorter wavelengths."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you convert frequency to wavelength?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To convert frequency to wavelength, divide the wave speed by the frequency: λ = v/f. For electromagnetic waves in vacuum, use the speed of light (c = 299,792,458 m/s). For example, 500 THz light has wavelength: 299,792,458 ÷ (500 × 10¹²) = 600 nm (orange light). Remember to convert frequency to Hz and wavelength to meters when using SI units."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the de Broglie wavelength?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The de Broglie wavelength describes the quantum mechanical wave nature of matter. Every moving particle has an associated wavelength calculated as λ = h/p = h/(mv), where h is Planck's constant (6.626 × 10⁻³⁴ J·s), m is mass, and v is velocity. Faster or heavier particles have shorter wavelengths. This wave behavior is significant for subatomic particles but negligible for macroscopic objects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the relationship between photon energy and wavelength?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Photon energy and wavelength are inversely related through the Planck-Einstein equation: E = hc/λ, where h is Planck's constant and c is the speed of light. This can be simplified to E(eV) = 1240/λ(nm). Shorter wavelengths (like X-rays and gamma rays) carry more energy than longer wavelengths (like radio waves). This explains why UV light can cause sunburn while visible light doesn't—UV photons have enough energy to damage DNA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you calculate sound wavelength?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sound wavelength uses the same formula λ = v/f, but with the speed of sound instead of light. In air at 20°C, sound travels at about 343 m/s. So a 440 Hz tone (A4) has a wavelength of 343 ÷ 440 = 0.78 m. Sound speed varies with temperature (v = 331.3 + 0.606×T in air) and is much faster in water (1480 m/s) and steel (5960 m/s)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the wavelengths of visible light colors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Visible light spans approximately 380-780 nm. Violet light has the shortest wavelengths (380-450 nm), followed by blue (450-485 nm), cyan (485-500 nm), green (500-565 nm), yellow (565-590 nm), orange (590-625 nm), and red (625-780 nm). Each color corresponds to a specific frequency range and photon energy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I calculate antenna length for a specific frequency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "First calculate the wavelength: λ = c/f where c = 299,792,458 m/s. Then divide by the antenna type factor: ¼ wave = λ/4, ½ wave dipole = λ/2, full wave = λ. Finally, multiply by the velocity factor (typically 0.95 for wire, 0.66 for coax) to get the physical length. For example, a ¼ wave antenna at 146 MHz: λ = 2.05 m, ¼ wave = 51.3 cm, with VF=0.95 gives 48.8 cm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is wavenumber and why is it used?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wavenumber (k) is the reciprocal of wavelength: k = 1/λ, typically expressed in cm⁻¹ for spectroscopy. It's directly proportional to energy (unlike wavelength which is inversely proportional), making it convenient for comparing spectral features. The angular wavenumber k = 2π/λ (in rad/m) appears in wave equations. Infrared spectroscopy commonly uses wavenumbers, with the mid-IR range spanning 400-4000 cm⁻¹."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is this calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This calculator uses the official SI values for physical constants: speed of light (299,792,458 m/s, exact by definition), Planck's constant (6.62607015 × 10⁻³⁴ J·s, exact by 2019 SI redefinition), and CODATA values for particle masses. Results are accurate for educational and practical applications. However, for professional or safety-critical work, always verify calculations independently. The de Broglie calculator uses non-relativistic equations, so results become approximate for particles above ~10% of light speed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the electromagnetic spectrum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The electromagnetic spectrum encompasses all types of electromagnetic radiation, arranged by wavelength or frequency. From shortest to longest wavelength: gamma rays (<10 pm), X-rays (10 pm–10 nm), ultraviolet (10–400 nm), visible light (400–700 nm), infrared (700 nm–1 mm), microwaves (1 mm–1 m), and radio waves (>1 m). All EM waves travel at the speed of light in vacuum but have vastly different properties and applications."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://wavelengthcalculator.org/#howto",
+        "name": "How to Use the Wavelength Calculator",
+        "description": "Step-by-step instructions for calculating wavelength, frequency, energy, and other wave properties using this free online physics calculator.",
+        "totalTime": "PT2M",
+        "tool": {
+          "@type": "HowToTool",
+          "name": "Web browser with JavaScript enabled"
+        },
+        "supply": [
+          {
+            "@type": "HowToSupply",
+            "name": "Known frequency or wavelength value"
+          },
+          {
+            "@type": "HowToSupply",
+            "name": "Appropriate unit for your measurement"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Select calculator tab",
+            "text": "Choose the appropriate tab: Wave Basics for λ=v/f calculations, De Broglie for particle wavelengths, Energy↔λ for photon energy, Sound for acoustic waves, Antenna for RF applications, or Wavenumber for spectroscopy."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Select what to solve for",
+            "text": "Use the radio buttons to select your target variable. For example, in Wave Basics, choose whether to solve for wavelength, frequency, or wave speed."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Enter known values",
+            "text": "Input your known values in the appropriate fields. Select the correct units from dropdown menus (Hz, kHz, MHz, THz for frequency; nm, μm, m for wavelength)."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Click Calculate",
+            "text": "Press the Calculate button to compute results. The calculator displays the answer along with additional information like EM spectrum classification and unit conversions."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "Interpret results",
+            "text": "Review your results including the primary calculated value, related quantities, and contextual information like visible light colors or musical notes for sound frequencies."
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://wavelengthcalculator.org/#examples",
+        "name": "Wavelength Calculator Examples",
+        "description": "Real-world examples showing practical applications of wavelength calculations",
+        "numberOfItems": 10,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Physics student calculating visible light frequency",
+            "description": "Calculate the frequency of green light (550 nm) using the Wave Basics tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Ham radio operator designing antenna",
+            "description": "Calculate quarter-wave antenna length for 146 MHz using the Antenna tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Audio engineer designing bass traps",
+            "description": "Calculate 80 Hz sound wavelength in air using the Sound tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Chemistry student in spectroscopy lab",
+            "description": "Convert IR wavelength to wavenumber using the Wavenumber tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Graduate student calculating electron wavelength",
+            "description": "Calculate de Broglie wavelength for electron microscopy using the De Broglie tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Teacher comparing UV and visible light energy",
+            "description": "Compare photon energies using the Energy↔Wavelength tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "RF engineer designing WiFi antenna",
+            "description": "Calculate half-wave dipole for 2.4 GHz using the Antenna tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Underwater acoustics researcher",
+            "description": "Calculate whale call wavelength in seawater using the Sound tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Medical physics student studying X-rays",
+            "description": "Calculate X-ray wavelength from photon energy using the Energy↔Wavelength tab"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Concert hall acoustician",
+            "description": "Calculate A4 (440 Hz) wavelength for acoustic design using the Sound tab"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="header"><div class="container"><div class="header-inner">
+    <a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/><path d="M2 12c2 3 4 6 6 6s4-6 6-6 4 6 6 6"/></svg><span>Wavelength Calculator</span></a>
+    <nav class="nav-desktop"><a href="/" class="active">Calculator</a><a href="/blog/">Articles</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+    <button class="nav-toggle" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div><nav class="nav-mobile"><a href="/">Calculator</a><a href="/blog/">Articles</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+
+  <main><div class="container content-narrow">
+    <h1>Wavelength Calculator</h1>
+    <p class="intro-text">Calculate wavelength, frequency, energy, and more with this free physics calculator. Use the <a href="/blog/wavelength-formula-explained/">wavelength formula</a> (λ = v/f) to convert between properties for <a href="/blog/electromagnetic-spectrum-wavelengths/">electromagnetic waves</a>, <a href="/blog/sound-wavelength-frequency-guide/">sound waves</a>, <a href="/blog/de-broglie-wavelength-equation/">de Broglie matter waves</a>, and <a href="/blog/quarter-wavelength-antenna-calculator/">RF antennas</a>. All calculations run locally in your browser—no data is sent to any server.</p>
+
+    <div class="callout-box" style="background:var(--primary-bg);border-left:4px solid var(--primary);padding:1rem 1.25rem;border-radius:0.5rem;margin-bottom:1.5rem;">
+      <h3 style="margin:0 0 0.75rem;font-size:1rem;color:var(--primary);">Key Takeaways</h3>
+      <ul style="margin:0;padding-left:1.25rem;">
+        <li><strong>Wavelength and frequency are inversely related:</strong> λ = v/f — double the frequency, halve the wavelength</li>
+        <li><strong>Speed of light:</strong> 299,792,458 m/s (exact by SI definition) — use this for all electromagnetic wave calculations</li>
+        <li><strong>Visible light:</strong> 400–700 nm wavelength, 430–750 THz frequency, 1.7–3.1 eV photon energy</li>
+        <li><strong>Sound vs. light:</strong> Sound is ~1 million times slower — sound wavelengths are measured in meters, light in nanometers</li>
+        <li><strong>De Broglie wavelength:</strong> λ = h/(mv) — particles act like waves at quantum scales (electrons ~0.1–1 nm)</li>
+        <li><strong>Antenna sizing:</strong> Physical length ≈ wavelength/n × velocity factor (typically 0.95 for wire antennas)</li>
+      </ul>
+    </div>
+
+    <div class="calculator-card">
+      <div class="calc-tabs">
+        <button class="calc-tab active" data-tab="wave"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span class="calc-tab-label">Wave Basics</span></button>
+        <button class="calc-tab" data-tab="debroglie"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="10" stroke-dasharray="4 2"/></svg><span class="calc-tab-label">De Broglie</span></button>
+        <button class="calc-tab" data-tab="energy"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span class="calc-tab-label">Energy↔λ</span></button>
+        <button class="calc-tab" data-tab="sound"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="calc-tab-label">Sound</span></button>
+        <button class="calc-tab" data-tab="antenna"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M12 2v8"/><path d="M4.93 10.93l2.83 2.83"/><path d="M19.07 10.93l-2.83 2.83"/><circle cx="12" cy="14" r="2"/><path d="M12 16v6"/></svg><span class="calc-tab-label">Antenna</span></button>
+        <button class="calc-tab" data-tab="wavenumber"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg><span class="calc-tab-label">Wavenumber</span></button>
+      </div>
+      
+      <!-- WAVE BASICS PANEL -->
+      <div id="panel-wave" class="calc-panel active">
+        <div class="formula-box">
+          <div class="formula">λ = v / f</div>
+          <div class="formula-description">Wavelength = Wave Speed ÷ Frequency</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">Solve For</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="wave-solve" value="wavelength" checked><span>Wavelength (λ)</span></label>
+              <label class="radio-option"><input type="radio" name="wave-solve" value="frequency"><span>Frequency (f)</span></label>
+              <label class="radio-option"><input type="radio" name="wave-solve" value="speed"><span>Speed (v)</span></label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" id="wave-speed-group">
+              <label class="form-label">Wave Speed (v)</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="wave-speed" class="form-input" value="299,792,458" step="any">
+                <span style="padding:0.5rem;color:var(--gray-500)">m/s</span>
+              </div>
+              <label class="checkbox-wrapper" style="margin-top:0.5rem"><input type="checkbox" id="use-light-speed" checked><span class="checkbox-label">Speed of light (c)</span></label>
+            </div>
+            <div class="form-group" id="wave-freq-group">
+              <label class="form-label">Frequency (f)</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="wave-freq" class="form-input" value="500" step="any">
+                <select id="wave-freq-unit" class="form-select"><option value="Hz">Hz</option><option value="kHz">kHz</option><option value="MHz">MHz</option><option value="GHz">GHz</option><option value="THz" selected>THz</option></select>
+              </div>
+            </div>
+          </div>
+          <div class="form-group" id="wave-wavelength-group" style="display:none">
+            <label class="form-label">Wavelength (λ)</label>
+            <div class="input-group">
+              <input type="text" inputmode="decimal" id="wave-wavelength" class="form-input" placeholder="Enter wavelength" step="any">
+              <select id="wave-wavelength-unit" class="form-select"><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option><option value="μm">μm</option><option value="nm" selected>nm</option><option value="Å">Å</option></select>
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-wave-btn">Calculate</button>
+        
+        <div class="results-section" id="wave-results">
+          <div class="result-primary">
+            <div class="result-label" id="wave-result-label">Wavelength (λ)</div>
+            <div class="result-value" id="wave-result-value">--</div>
+            <div class="result-units" id="wave-result-units"></div>
+          </div>
+          <div class="results-grid">
+            <div class="result-item"><div class="result-item-label">Wavelength</div><div class="result-item-value" id="wave-result-wavelength">--</div></div>
+            <div class="result-item"><div class="result-item-label">Frequency</div><div class="result-item-value" id="wave-result-freq">--</div></div>
+            <div class="result-item"><div class="result-item-label">Wave Speed</div><div class="result-item-value" id="wave-result-speed">--</div></div>
+          </div>
+          <div class="result-item" style="margin-top:1rem"><div class="result-item-label">EM Spectrum Classification</div><div class="result-item-value" id="wave-em-class">--</div></div>
+          <div class="color-swatch" id="wave-color-swatch" style="display:none">--</div>
+          
+          <div class="em-spectrum">
+            <div class="em-spectrum-title">Electromagnetic Spectrum Position</div>
+            <div class="em-spectrum-bar">
+              <div class="em-band gamma">γ</div>
+              <div class="em-band xray">X</div>
+              <div class="em-band uv">UV</div>
+              <div class="em-band visible">Vis</div>
+              <div class="em-band ir">IR</div>
+              <div class="em-band micro">μW</div>
+              <div class="em-band radio">Radio</div>
+              <div class="em-marker" id="em-marker">▼</div>
+              <div class="em-marker-label" id="em-marker-label"></div>
+            </div>
+          </div>
+          
+          <div class="wave-visualizer">
+            <canvas id="wave-canvas" class="wave-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <!-- DE BROGLIE PANEL -->
+      <div id="panel-debroglie" class="calc-panel">
+        <div class="formula-box">
+          <div class="formula">λ = h / (m × v) = h / p</div>
+          <div class="formula-description">De Broglie wavelength of matter waves</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">Particle Type</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="particle" value="electron" checked><span>Electron</span></label>
+              <label class="radio-option"><input type="radio" name="particle" value="proton"><span>Proton</span></label>
+              <label class="radio-option"><input type="radio" name="particle" value="neutron"><span>Neutron</span></label>
+              <label class="radio-option"><input type="radio" name="particle" value="custom"><span>Custom</span></label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Velocity</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="particle-velocity" class="form-input" value="1e6" step="any">
+                <select id="velocity-unit" class="form-select"><option value="ms" selected>m/s</option><option value="c">× c</option></select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Custom Mass (×10⁻³¹ kg)</label>
+              <input type="text" inputmode="decimal" id="custom-mass" class="form-input" value="9.109" step="any" placeholder="For custom particle">
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-debroglie-btn">Calculate De Broglie Wavelength</button>
+        
+        <div class="results-section" id="debroglie-results">
+          <div class="result-primary">
+            <div class="result-label">De Broglie Wavelength</div>
+            <div class="result-value" id="debroglie-result-value">--</div>
+            <div class="result-sublabel" id="debroglie-result-sci">--</div>
+          </div>
+          <div class="result-item" style="margin-top:1rem"><div class="result-item-label">Momentum (p)</div><div class="result-item-value" id="debroglie-momentum">--</div></div>
+        </div>
+      </div>
+      
+      <!-- ENERGY PANEL -->
+      <div id="panel-energy" class="calc-panel">
+        <div class="formula-box">
+          <div class="formula">E = hc / λ = hf</div>
+          <div class="formula-description">Photon energy ↔ Wavelength (Planck-Einstein relation)</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">Solve For</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="energy-solve" value="wavelength" checked><span>Wavelength from Energy</span></label>
+              <label class="radio-option"><input type="radio" name="energy-solve" value="energy"><span>Energy from Wavelength</span></label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" id="energy-energy-group">
+              <label class="form-label">Photon Energy</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="photon-energy" class="form-input" value="2.5" step="any">
+                <select id="energy-unit" class="form-select"><option value="eV" selected>eV</option><option value="keV">keV</option><option value="MeV">MeV</option><option value="J">J</option></select>
+              </div>
+            </div>
+            <div class="form-group" id="energy-wavelength-group" style="display:none">
+              <label class="form-label">Wavelength</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="energy-wavelength" class="form-input" value="500" step="any">
+                <select id="energy-wavelength-unit" class="form-select"><option value="nm" selected>nm</option><option value="μm">μm</option><option value="Å">Å</option><option value="m">m</option></select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-energy-btn">Calculate</button>
+        
+        <div class="results-section" id="energy-results">
+          <div class="result-primary">
+            <div class="result-label" id="energy-result-label">Wavelength</div>
+            <div class="result-value" id="energy-result-value">--</div>
+          </div>
+          <div class="results-grid">
+            <div class="result-item"><div class="result-item-label">Wavelength</div><div class="result-item-value" id="energy-result-wavelength">--</div></div>
+            <div class="result-item"><div class="result-item-label">Energy</div><div class="result-item-value" id="energy-result-energy">--</div></div>
+            <div class="result-item"><div class="result-item-label">Frequency</div><div class="result-item-value" id="energy-result-freq">--</div></div>
+          </div>
+          <div class="result-item" style="margin-top:1rem"><div class="result-item-label">Classification</div><div class="result-item-value" id="energy-em-class">--</div></div>
+        </div>
+      </div>
+      
+      <!-- SOUND PANEL -->
+      <div id="panel-sound" class="calc-panel">
+        <div class="formula-box">
+          <div class="formula">λ = v<sub>sound</sub> / f</div>
+          <div class="formula-description">Sound wavelength in various media</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Frequency</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="sound-freq" class="form-input" value="440" step="any">
+                <span style="padding:0.5rem;color:var(--gray-500)">Hz</span>
+              </div>
+              <div class="form-hint">A4 = 440 Hz, middle C = 262 Hz</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Medium</label>
+              <select id="sound-medium" class="form-select" style="width:100%">
+                <option value="air" selected>Air (temp-dependent)</option>
+                <option value="water">Water (~1480 m/s)</option>
+                <option value="steel">Steel (~5960 m/s)</option>
+                <option value="custom">Custom speed</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Temperature (for air)</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="sound-temp" class="form-input" value="20" step="1">
+                <span style="padding:0.5rem;color:var(--gray-500)">°C</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Custom Speed (m/s)</label>
+              <input type="text" inputmode="decimal" id="custom-sound-speed" class="form-input" value="343" step="any">
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-sound-btn">Calculate Sound Wavelength</button>
+        
+        <div class="results-section" id="sound-results">
+          <div class="result-primary">
+            <div class="result-label">Sound Wavelength</div>
+            <div class="result-value" id="sound-result-value">--</div>
+          </div>
+          <div class="results-grid">
+            <div class="result-item"><div class="result-item-label">Meters</div><div class="result-item-value" id="sound-result-m">--</div></div>
+            <div class="result-item"><div class="result-item-label">Centimeters</div><div class="result-item-value" id="sound-result-cm">--</div></div>
+            <div class="result-item"><div class="result-item-label">Feet</div><div class="result-item-value" id="sound-result-ft">--</div></div>
+          </div>
+          <div class="results-grid" style="margin-top:0.75rem">
+            <div class="result-item"><div class="result-item-label">Inches</div><div class="result-item-value" id="sound-result-in">--</div></div>
+            <div class="result-item"><div class="result-item-label">Speed Used</div><div class="result-item-value" id="sound-speed-used">--</div></div>
+            <div class="result-item"><div class="result-item-label">¼ Wavelength</div><div class="result-item-value" id="sound-quarter-wave">--</div></div>
+          </div>
+          <div class="result-item" style="margin-top:1rem"><div class="result-item-label">Musical Note</div><div class="result-item-value" id="sound-note">--</div></div>
+        </div>
+      </div>
+      
+      <!-- ANTENNA PANEL -->
+      <div id="panel-antenna" class="calc-panel">
+        <div class="formula-box">
+          <div class="formula">L = λ × VF / n</div>
+          <div class="formula-description">Antenna length with velocity factor</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Frequency</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="antenna-freq" class="form-input" value="144" step="any">
+                <select id="antenna-freq-unit" class="form-select"><option value="MHz" selected>MHz</option><option value="GHz">GHz</option><option value="kHz">kHz</option></select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Velocity Factor</label>
+              <input type="text" inputmode="decimal" id="velocity-factor" class="form-input" value="0.95" step="0.01" min="0.1" max="1">
+              <div class="form-hint">1.0 = free space, 0.66 = coax, 0.95 = wire</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Antenna Type</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="antenna-type" value="quarter" checked><span>¼ Wave</span></label>
+              <label class="radio-option"><input type="radio" name="antenna-type" value="half"><span>½ Wave Dipole</span></label>
+              <label class="radio-option"><input type="radio" name="antenna-type" value="full"><span>Full Wave</span></label>
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-antenna-btn">Calculate Antenna Length</button>
+        
+        <div class="results-section" id="antenna-results">
+          <div class="result-primary">
+            <div class="result-label" id="antenna-result-label">Antenna Length</div>
+            <div class="result-value" id="antenna-result-value">--</div>
+          </div>
+          <div class="results-grid">
+            <div class="result-item"><div class="result-item-label">Full Wavelength</div><div class="result-item-value" id="antenna-wavelength">--</div></div>
+            <div class="result-item"><div class="result-item-label">Physical Length</div><div class="result-item-value" id="antenna-physical">--</div></div>
+            <div class="result-item"><div class="result-item-label">Adjusted <span id="antenna-vf-note"></span></div><div class="result-item-value" id="antenna-adjusted">--</div></div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- WAVENUMBER PANEL -->
+      <div id="panel-wavenumber" class="calc-panel">
+        <div class="formula-box">
+          <div class="formula">k = 1/λ &nbsp;&nbsp;or&nbsp;&nbsp; k = 2π/λ</div>
+          <div class="formula-description">Wavenumber (spectroscopic & angular)</div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">Convert From</label>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="wavenumber-from" value="wavelength" checked><span>Wavelength → Wavenumber</span></label>
+              <label class="radio-option"><input type="radio" name="wavenumber-from" value="wavenumber"><span>Wavenumber → Wavelength</span></label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Wavelength</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="wn-wavelength" class="form-input" value="500" step="any">
+                <select id="wn-wavelength-unit" class="form-select"><option value="nm" selected>nm</option><option value="μm">μm</option><option value="m">m</option><option value="cm">cm</option></select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Wavenumber</label>
+              <div class="input-group">
+                <input type="text" inputmode="decimal" id="wn-value" class="form-input" value="20000" step="any">
+                <select id="wn-unit" class="form-select"><option value="cm-1" selected>cm⁻¹</option><option value="m-1">m⁻¹</option></select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="calculate-btn" id="calc-wavenumber-btn">Calculate</button>
+        
+        <div class="results-section" id="wavenumber-results">
+          <div class="result-primary">
+            <div class="result-label">Wavenumber (k)</div>
+            <div class="result-value" id="wn-result-value">--</div>
+          </div>
+          <div class="results-grid">
+            <div class="result-item"><div class="result-item-label">Wavenumber (m⁻¹)</div><div class="result-item-value" id="wn-result-m">--</div></div>
+            <div class="result-item"><div class="result-item-label">Angular (rad/m)</div><div class="result-item-value" id="wn-result-angular">--</div></div>
+            <div class="result-item"><div class="result-item-label">Wavelength</div><div class="result-item-value" id="wn-result-wavelength">--</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Content sections -->
+    <section class="content-section">
+      <h2>Wavelength Formula</h2>
+      <p>The <a href="/blog/wavelength-formula-explained/">wavelength formula</a> relates wavelength (λ), frequency (f), and wave speed (v):</p>
+      <div class="formula-box"><div class="formula">λ = v / f</div></div>
+      <p>For electromagnetic waves (light, radio, X-rays), the wave speed is the <a href="/blog/speed-of-light-wavelength-frequency/">speed of light</a>:</p>
+      <div class="formula-box"><div class="formula">λ = c / f &nbsp;&nbsp;where c = 299,792,458 m/s</div></div>
+      <p>This fundamental relationship means higher frequency waves have shorter wavelengths, and vice versa. Understanding this inverse relationship is key to <a href="/blog/frequency-to-wavelength-conversion/">frequency to wavelength conversions</a>.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Electromagnetic Spectrum</h2>
+      <p>The table below shows the complete <a href="/blog/electromagnetic-spectrum-wavelengths/">electromagnetic spectrum</a> with wavelength and frequency ranges. For detailed information about <a href="/blog/visible-light-wavelength-colors/">visible light colors and wavelengths</a>, see our dedicated guide.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Type</th><th>Wavelength</th><th>Frequency</th><th>Applications</th></tr></thead>
+          <tbody>
+            <tr><td>Gamma rays</td><td>&lt; 10 pm</td><td>&gt; 30 EHz</td><td>Medical imaging, cancer treatment</td></tr>
+            <tr><td>X-rays</td><td>10 pm - 10 nm</td><td>30 PHz - 30 EHz</td><td>Medical imaging, security</td></tr>
+            <tr><td>Ultraviolet</td><td>10 nm - 400 nm</td><td>750 THz - 30 PHz</td><td>Sterilization, black lights</td></tr>
+            <tr><td>Visible light</td><td>400 nm - 700 nm</td><td>430 THz - 750 THz</td><td>Human vision, displays</td></tr>
+            <tr><td>Infrared</td><td>700 nm - 1 mm</td><td>300 GHz - 430 THz</td><td>Remote controls, thermal imaging</td></tr>
+            <tr><td>Microwave</td><td>1 mm - 1 m</td><td>300 MHz - 300 GHz</td><td>WiFi, radar, cooking</td></tr>
+            <tr><td>Radio</td><td>&gt; 1 m</td><td>&lt; 300 MHz</td><td>Broadcasting, communication</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The photon energy varies across the spectrum—see how <a href="/blog/photon-energy-wavelength-calculator/">photon energy relates to wavelength</a> through the Planck-Einstein relation (E = hc/λ).</p>
+    </section>
+    
+    <section class="content-section">
+      <h2>How to Use This Calculator</h2>
+      <p>This wavelength calculator provides six specialized tools for different wave physics calculations. Here's how to use each tab effectively:</p>
+
+      <h3>Wave Basics Tab</h3>
+      <p>The Wave Basics calculator uses the fundamental wave equation <strong>λ = v/f</strong> to convert between wavelength, frequency, and wave speed.</p>
+      <ol>
+        <li><strong>Select what to solve for:</strong> Choose wavelength (λ), frequency (f), or wave speed (v) using the radio buttons at the top</li>
+        <li><strong>Set the wave speed:</strong> Keep "Speed of light" checked for electromagnetic waves (light, radio, X-rays). Uncheck it to enter a custom speed for other wave types</li>
+        <li><strong>Enter your known value:</strong> If solving for wavelength, enter the frequency. If solving for frequency, enter the wavelength. If solving for speed, enter both</li>
+        <li><strong>Select appropriate units:</strong> Use the dropdown menus to match your input (Hz, kHz, MHz, GHz, THz for frequency; m, cm, mm, μm, nm, Å for wavelength)</li>
+        <li><strong>Click Calculate:</strong> Results show wavelength, frequency, speed, electromagnetic spectrum classification, and a visual wave representation</li>
+      </ol>
+      <p><strong>Tips:</strong> For visible light calculations, use THz for frequency or nm for wavelength. The calculator automatically identifies the EM spectrum region and displays the actual color for visible wavelengths (400-700 nm).</p>
+
+      <h3>De Broglie Tab</h3>
+      <p>Calculate the quantum mechanical wavelength of particles using <strong>λ = h/(mv)</strong>, the de Broglie equation.</p>
+      <ol>
+        <li><strong>Select particle type:</strong> Choose electron, proton, neutron, or custom. The calculator uses precise particle masses (electron: 9.109×10⁻³¹ kg)</li>
+        <li><strong>Enter velocity:</strong> Input the particle speed in m/s, or use "× c" to enter as a fraction of light speed (e.g., 0.01 for 1% of c)</li>
+        <li><strong>For custom particles:</strong> Enter the mass in units of 10⁻³¹ kg. An electron is 9.109, a proton is 1672.6</li>
+        <li><strong>Click Calculate:</strong> Results show the de Broglie wavelength and particle momentum</li>
+      </ol>
+      <p><strong>Tips:</strong> The de Broglie wavelength becomes significant at atomic scales. For electrons in typical experiments (10⁶ m/s), expect wavelengths around 0.7 nm. This calculator uses non-relativistic equations; for particles above 10% of light speed, relativistic corrections may be needed.</p>
+
+      <h3>Energy↔Wavelength Tab</h3>
+      <p>Convert between photon energy and wavelength using the Planck-Einstein relation <strong>E = hc/λ</strong>.</p>
+      <ol>
+        <li><strong>Select conversion direction:</strong> Choose "Wavelength from Energy" if you know the photon energy, or "Energy from Wavelength" if you know the wavelength</li>
+        <li><strong>Enter your known value:</strong> For energy, use eV (electron volts), keV, MeV, or J (joules). For wavelength, use nm, μm, Å, or m</li>
+        <li><strong>Click Calculate:</strong> Results show the converted value plus frequency and EM spectrum classification</li>
+      </ol>
+      <p><strong>Tips:</strong> A useful reference: 1 eV corresponds to 1240 nm (near-infrared). Visible light photons have energies of 1.7-3.1 eV. X-ray photons are typically in the keV range.</p>
+
+      <h3>Sound Tab</h3>
+      <p>Calculate acoustic wavelengths in different media using <strong>λ = v/f</strong> with the speed of sound.</p>
+      <ol>
+        <li><strong>Enter frequency:</strong> Input the sound frequency in Hz. Common references: A4 = 440 Hz, middle C = 262 Hz, human hearing range is 20-20,000 Hz</li>
+        <li><strong>Select medium:</strong> Choose air (temperature-dependent), water (1480 m/s), steel (5960 m/s), or enter a custom speed</li>
+        <li><strong>Set temperature:</strong> For air, enter the temperature in °C. Sound speed in air is calculated as 331.3 + 0.606×T m/s</li>
+        <li><strong>Click Calculate:</strong> Results show wavelength in multiple units (m, cm, ft, in), the speed used, quarter-wavelength, and the nearest musical note</li>
+      </ol>
+      <p><strong>Tips:</strong> Quarter-wavelength measurements are important for acoustic treatment and speaker placement. Sound wavelengths are much longer than light—a 440 Hz tone has a 78 cm wavelength in air, while 440 THz light has a wavelength of 680 nm.</p>
+
+      <h3>Antenna Tab</h3>
+      <p>Calculate antenna dimensions for radio frequency applications using <strong>L = λ × VF / n</strong>.</p>
+      <ol>
+        <li><strong>Enter operating frequency:</strong> Input the frequency in kHz, MHz, or GHz. Common amateur bands: 2m (144-148 MHz), 70cm (420-450 MHz)</li>
+        <li><strong>Set velocity factor:</strong> Use 1.0 for free space (theoretical), 0.95 for typical wire antennas, 0.66 for coaxial cable</li>
+        <li><strong>Select antenna type:</strong> Choose ¼ wave (ground plane, vertical), ½ wave (dipole), or full wave</li>
+        <li><strong>Click Calculate:</strong> Results show the physical antenna length in both metric and imperial units</li>
+      </ol>
+      <p><strong>Tips:</strong> The velocity factor accounts for slower wave propagation in physical conductors. Start with calculated values and fine-tune with an antenna analyzer. A ¼ wave antenna for 146 MHz (2m band) is approximately 49 cm with VF=0.95.</p>
+
+      <h3>Wavenumber Tab</h3>
+      <p>Convert between wavelength and wavenumber using <strong>k = 1/λ</strong> (spectroscopic) or <strong>k = 2π/λ</strong> (angular).</p>
+      <ol>
+        <li><strong>Select conversion direction:</strong> Choose wavelength to wavenumber or wavenumber to wavelength</li>
+        <li><strong>Enter your value:</strong> Wavelength in nm, μm, m, or cm. Wavenumber in cm⁻¹ or m⁻¹</li>
+        <li><strong>Click Calculate:</strong> Results show both spectroscopic wavenumber (cm⁻¹) and angular wavenumber (rad/m), plus the corresponding wavelength</li>
+      </ol>
+      <p><strong>Tips:</strong> Spectroscopic wavenumber (cm⁻¹) is standard in infrared spectroscopy and Raman spectroscopy. Visible light spans roughly 14,000-25,000 cm⁻¹. The angular wavenumber (rad/m) appears in wave equations and quantum mechanics.</p>
+
+      <h3>Common Mistakes to Avoid</h3>
+      <ul>
+        <li><strong>Unit confusion:</strong> Always check that your unit selection matches your input. 500 MHz is very different from 500 THz</li>
+        <li><strong>Speed of sound vs. light:</strong> Sound travels about a million times slower than light. Make sure you're using the correct speed for your wave type</li>
+        <li><strong>Temperature effects:</strong> Sound speed in air varies significantly with temperature—about 0.6 m/s per degree Celsius</li>
+        <li><strong>Velocity factor:</strong> Real antennas are shorter than the theoretical length. Always apply the velocity factor for accurate results</li>
+        <li><strong>Relativistic particles:</strong> The de Broglie calculator uses classical equations. For particles approaching light speed, results become approximate</li>
+      </ul>
+
+      <div class="callout-box" style="background:linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);border-left:4px solid #f59e0b;padding:1rem 1.25rem;border-radius:0.5rem;margin-top:1.5rem;">
+        <h4 style="margin:0 0 0.5rem;font-size:0.95rem;color:#92400e;">Pro Tip: Quick Mental Math</h4>
+        <p style="margin:0;font-size:0.9rem;">For electromagnetic waves, remember <strong>300/f(MHz) = λ(m)</strong>. This approximation (using 300 instead of 299.79) works great for quick estimates. A 100 MHz FM station? About 3 meters. WiFi at 2400 MHz? About 12.5 cm. For visible light, memorize <strong>E(eV) × λ(nm) ≈ 1240</strong> for instant photon energy conversions.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Real-World Examples</h2>
+      <p>These examples illustrate how different people use the wavelength calculator in practical situations. All calculations use the actual formulas and constants from this calculator.</p>
+
+      <h3>Example 1: Physics Student Studying Visible Light</h3>
+      <p>Emma, a first-year physics student, needs to calculate the frequency of green light with a wavelength of 550 nm for her optics homework.</p>
+      <p><strong>Using the Wave Basics tab:</strong></p>
+      <ul>
+        <li>Selects "Frequency (f)" as the solve target</li>
+        <li>Keeps "Speed of light" checked (c = 299,792,458 m/s)</li>
+        <li>Enters 550 in the wavelength field and selects "nm"</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The frequency is <strong>545 THz</strong> (5.45 × 10¹⁴ Hz). The calculator confirms this is visible light and shows a green color swatch. Emma can verify this makes sense: visible light frequencies range from about 430-750 THz.</p>
+
+      <h3>Example 2: Ham Radio Operator Building an Antenna</h3>
+      <p>Carlos, a licensed amateur radio operator, wants to build a quarter-wave vertical antenna for the 2-meter band at 146 MHz.</p>
+      <p><strong>Using the Antenna tab:</strong></p>
+      <ul>
+        <li>Enters 146 in the frequency field and selects "MHz"</li>
+        <li>Sets velocity factor to 0.95 (standard for wire antennas)</li>
+        <li>Selects "¼ Wave" antenna type</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The antenna should be <strong>48.8 cm (19.2 inches)</strong>. The full wavelength is 2.05 m, which is why it's called the "2-meter band." Carlos cuts his antenna wire to 49 cm and fine-tunes with his antenna analyzer.</p>
+
+      <h3>Example 3: Audio Engineer Treating a Recording Studio</h3>
+      <p>Priya, an audio engineer, needs to calculate bass trap dimensions for frequencies around 80 Hz in her new studio. Room temperature is 22°C.</p>
+      <p><strong>Using the Sound tab:</strong></p>
+      <ul>
+        <li>Enters 80 in the frequency field (Hz)</li>
+        <li>Selects "Air (temp-dependent)" as the medium</li>
+        <li>Enters 22 for temperature</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The wavelength is <strong>4.31 m (14.1 feet)</strong>. The quarter-wavelength is 1.08 m (3.5 ft). This tells Priya that effective bass trapping for 80 Hz requires absorption panels at least 1 meter deep, or placement in room corners where pressure builds up.</p>
+
+      <h3>Example 4: Chemistry Student in Spectroscopy Lab</h3>
+      <p>David needs to convert an infrared absorption peak from wavelength (3400 nm) to wavenumber for his IR spectroscopy report.</p>
+      <p><strong>Using the Wavenumber tab:</strong></p>
+      <ul>
+        <li>Selects "Wavelength → Wavenumber"</li>
+        <li>Enters 3400 in wavelength field and selects "nm"</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The spectroscopic wavenumber is <strong>2941 cm⁻¹</strong>. David recognizes this as the O-H stretching region, indicating hydroxyl groups in his sample. IR spectroscopy charts typically use wavenumbers because they're directly proportional to energy.</p>
+
+      <h3>Example 5: Graduate Student Calculating Electron Wavelength</h3>
+      <p>Dr. Chen's graduate student, Ming, is setting up an electron microscope experiment and needs to know the de Broglie wavelength of electrons accelerated to 0.5% of the speed of light.</p>
+      <p><strong>Using the De Broglie tab:</strong></p>
+      <ul>
+        <li>Selects "Electron" as the particle type</li>
+        <li>Enters 0.005 in velocity field and selects "× c"</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The de Broglie wavelength is <strong>4.85 × 10⁻¹¹ m (0.485 Å)</strong>. This is much smaller than visible light wavelengths (400-700 nm), which explains why electron microscopes can resolve much finer details than optical microscopes.</p>
+
+      <h3>Example 6: High School Teacher Demonstrating Energy-Wavelength Relationship</h3>
+      <p>Mr. Thompson wants to show his AP Physics students why ultraviolet light causes sunburns but visible light doesn't, by comparing their photon energies.</p>
+      <p><strong>Using the Energy↔Wavelength tab:</strong></p>
+      <ul>
+        <li>For UV-B light (300 nm): Selects "Energy from Wavelength," enters 300 nm</li>
+        <li>For red light (700 nm): Enters 700 nm</li>
+        <li>Compares results</li>
+      </ul>
+      <p><strong>Results:</strong> UV-B photons have <strong>4.13 eV</strong>, while red light photons have only <strong>1.77 eV</strong>. This explains the biological effect: UV photons have enough energy to break chemical bonds in DNA and skin cells, while visible light photons don't.</p>
+
+      <h3>Example 7: RF Engineer Checking WiFi Antenna Design</h3>
+      <p>Fatima is designing a half-wave dipole antenna for a 2.4 GHz WiFi application and needs to calculate the optimal element length.</p>
+      <p><strong>Using the Antenna tab:</strong></p>
+      <ul>
+        <li>Enters 2.4 in frequency field and selects "GHz"</li>
+        <li>Sets velocity factor to 0.95 for the antenna wire</li>
+        <li>Selects "½ Wave Dipole"</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> Each dipole element should be <strong>5.9 cm (2.3 inches)</strong>. The full wavelength at 2.4 GHz is 12.5 cm, so half-wave is 6.25 cm before applying the velocity factor. This matches commercial WiFi antenna dimensions.</p>
+
+      <h3>Example 8: Underwater Acoustics Researcher</h3>
+      <p>Dr. Patel studies whale communication and needs to know the wavelength of a 52 Hz "loneliest whale" call in seawater.</p>
+      <p><strong>Using the Sound tab:</strong></p>
+      <ul>
+        <li>Enters 52 in frequency field (Hz)</li>
+        <li>Selects "Water (~1480 m/s)" as the medium</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The wavelength is <strong>28.5 meters (93.5 feet)</strong>. This explains why low-frequency whale calls travel vast distances through the ocean—wavelengths much larger than typical obstacles pass around them with minimal absorption.</p>
+
+      <h3>Example 9: Medical Physics Student Studying X-rays</h3>
+      <p>Aisha is studying diagnostic radiology and wants to understand the relationship between X-ray photon energy (typically 20-150 keV) and wavelength.</p>
+      <p><strong>Using the Energy↔Wavelength tab:</strong></p>
+      <ul>
+        <li>Selects "Wavelength from Energy"</li>
+        <li>Enters 50 in energy field and selects "keV" (typical chest X-ray)</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> A 50 keV X-ray photon has a wavelength of <strong>0.0248 nm (24.8 pm)</strong>. This is about 20,000 times shorter than visible light, which is why X-rays can penetrate soft tissue while visible light cannot.</p>
+
+      <h3>Example 10: Concert Hall Acoustician</h3>
+      <p>James is analyzing the acoustic properties of a concert hall and needs wavelength data for the standard orchestral tuning pitch (A4 = 440 Hz) at normal room temperature.</p>
+      <p><strong>Using the Sound tab:</strong></p>
+      <ul>
+        <li>Enters 440 in frequency field (Hz)</li>
+        <li>Selects "Air (temp-dependent)"</li>
+        <li>Enters 20 for temperature (°C)</li>
+        <li>Clicks Calculate</li>
+      </ul>
+      <p><strong>Result:</strong> The wavelength is <strong>78 cm (2.56 feet)</strong>. The quarter-wavelength is 19.5 cm. James uses this to ensure diffuser panels and seat spacing don't create destructive interference at this critical frequency. The calculator also confirms this is note A4.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>When to Use This Calculator</h2>
+      <p>This wavelength calculator is designed for specific situations where you need to convert between wave properties or calculate wave characteristics. Here are the scenarios where it provides the most value:</p>
+
+      <h3>Education and Learning</h3>
+      <ul>
+        <li><strong>Physics homework and exams:</strong> Verify your hand calculations for wave problems, or quickly explore "what if" scenarios to build intuition</li>
+        <li><strong>Understanding the electromagnetic spectrum:</strong> See how frequency and wavelength relate across radio waves, microwaves, light, and X-rays</li>
+        <li><strong>Quantum mechanics concepts:</strong> Explore de Broglie wavelengths to understand wave-particle duality</li>
+        <li><strong>Lab preparation:</strong> Calculate expected values before running experiments in optics or spectroscopy labs</li>
+      </ul>
+
+      <h3>Amateur Radio and RF Engineering</h3>
+      <ul>
+        <li><strong>Antenna design:</strong> Calculate the physical length of dipoles, verticals, and other antennas for any frequency band</li>
+        <li><strong>Band planning:</strong> Convert between frequency and wavelength when discussing or documenting amateur radio bands</li>
+        <li><strong>Feedline calculations:</strong> Determine wavelength for cutting coax to specific electrical lengths</li>
+      </ul>
+
+      <h3>Audio and Acoustics</h3>
+      <ul>
+        <li><strong>Room acoustics:</strong> Calculate wavelengths for bass trapping, diffuser design, and absorber placement</li>
+        <li><strong>Speaker placement:</strong> Determine quarter-wavelength distances to avoid acoustic cancellation</li>
+        <li><strong>Musical instrument design:</strong> Relate pipe or string lengths to their resonant frequencies</li>
+      </ul>
+
+      <h3>Spectroscopy and Chemistry</h3>
+      <ul>
+        <li><strong>IR spectroscopy:</strong> Convert between wavelength (nm, μm) and wavenumber (cm⁻¹) for spectral analysis</li>
+        <li><strong>UV-Vis spectroscopy:</strong> Calculate photon energy from wavelength to understand electronic transitions</li>
+        <li><strong>Raman spectroscopy:</strong> Work with wavenumber shifts and their corresponding wavelengths</li>
+      </ul>
+
+      <h3>Research and Professional Applications</h3>
+      <ul>
+        <li><strong>Electron microscopy:</strong> Calculate de Broglie wavelengths for electrons at various accelerating voltages</li>
+        <li><strong>X-ray crystallography:</strong> Relate X-ray energy to wavelength for diffraction experiments</li>
+        <li><strong>Telecommunications:</strong> Convert between frequency allocations and wavelength (fiber optics, wireless systems)</li>
+      </ul>
+
+      <h3>Who Benefits Most</h3>
+      <ul>
+        <li><strong>Students:</strong> From high school physics through graduate studies in physics, chemistry, engineering, and related fields</li>
+        <li><strong>Educators:</strong> Teachers demonstrating wave concepts or preparing examples for class</li>
+        <li><strong>Amateur radio operators:</strong> Hams designing antennas or understanding propagation</li>
+        <li><strong>Audio professionals:</strong> Sound engineers, acousticians, and studio designers</li>
+        <li><strong>Researchers:</strong> Scientists needing quick conversions for spectroscopy, microscopy, or wave physics</li>
+        <li><strong>Hobbyists:</strong> Anyone curious about wave physics, from telescope builders to synthesizer enthusiasts</li>
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Quick Reference Tables</h2>
+      <p>These reference tables are based on the constants and formulas used in this calculator. Use them for quick lookups without needing to calculate.</p>
+
+      <h3>Visible Light Colors and Wavelengths</h3>
+      <p>The visible spectrum spans wavelengths from approximately 380 nm to 780 nm. This table shows the color ranges as defined in the calculator.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Color</th><th>Wavelength Range</th><th>Frequency Range</th><th>Photon Energy</th></tr></thead>
+          <tbody>
+            <tr><td style="color:#8B00FF">Violet</td><td>380–450 nm</td><td>668–789 THz</td><td>2.76–3.26 eV</td></tr>
+            <tr><td style="color:#0000FF">Blue</td><td>450–485 nm</td><td>618–668 THz</td><td>2.56–2.76 eV</td></tr>
+            <tr><td style="color:#00CCCC">Cyan</td><td>485–500 nm</td><td>600–618 THz</td><td>2.48–2.56 eV</td></tr>
+            <tr><td style="color:#00AA00">Green</td><td>500–565 nm</td><td>531–600 THz</td><td>2.19–2.48 eV</td></tr>
+            <tr><td style="color:#CCCC00">Yellow</td><td>565–590 nm</td><td>508–531 THz</td><td>2.10–2.19 eV</td></tr>
+            <tr><td style="color:#FFA500">Orange</td><td>590–625 nm</td><td>480–508 THz</td><td>1.98–2.10 eV</td></tr>
+            <tr><td style="color:#FF0000">Red</td><td>625–780 nm</td><td>384–480 THz</td><td>1.59–1.98 eV</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Speed of Sound in Different Media</h3>
+      <p>Sound speed varies dramatically depending on the medium. These values are used by the Sound tab calculator.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Medium</th><th>Speed (m/s)</th><th>Speed (ft/s)</th><th>440 Hz Wavelength</th></tr></thead>
+          <tbody>
+            <tr><td>Air at 0°C</td><td>331.3</td><td>1087</td><td>75.3 cm</td></tr>
+            <tr><td>Air at 20°C</td><td>343.4</td><td>1127</td><td>78.0 cm</td></tr>
+            <tr><td>Air at 30°C</td><td>349.5</td><td>1147</td><td>79.4 cm</td></tr>
+            <tr><td>Water (20°C)</td><td>1,480</td><td>4,856</td><td>3.36 m</td></tr>
+            <tr><td>Steel</td><td>5,960</td><td>19,554</td><td>13.5 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For air, the calculator uses the formula: <strong>v = 331.3 + 0.606 × T</strong> (where T is temperature in °C).</p>
+
+      <h3>Particle Masses for De Broglie Calculations</h3>
+      <p>These are the exact mass values used by the De Broglie tab. The masses are from CODATA 2018 values.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Particle</th><th>Mass (kg)</th><th>Mass (×10⁻³¹ kg)</th><th>λ at 1×10⁶ m/s</th></tr></thead>
+          <tbody>
+            <tr><td>Electron</td><td>9.1093837 × 10⁻³¹</td><td>9.109</td><td>0.727 nm</td></tr>
+            <tr><td>Proton</td><td>1.6726219 × 10⁻²⁷</td><td>1,672.6</td><td>0.396 pm</td></tr>
+            <tr><td>Neutron</td><td>1.6749275 × 10⁻²⁷</td><td>1,674.9</td><td>0.395 pm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Common Amateur Radio Bands and Antenna Lengths</h3>
+      <p>Quick reference for ¼ wave vertical antenna lengths on popular amateur radio bands (with VF = 0.95).</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Band</th><th>Frequency</th><th>Full λ</th><th>¼ Wave (VF=0.95)</th></tr></thead>
+          <tbody>
+            <tr><td>160m</td><td>1.9 MHz</td><td>157.8 m</td><td>37.5 m (123 ft)</td></tr>
+            <tr><td>80m</td><td>3.7 MHz</td><td>81.0 m</td><td>19.2 m (63 ft)</td></tr>
+            <tr><td>40m</td><td>7.15 MHz</td><td>41.9 m</td><td>9.96 m (32.7 ft)</td></tr>
+            <tr><td>20m</td><td>14.2 MHz</td><td>21.1 m</td><td>5.01 m (16.4 ft)</td></tr>
+            <tr><td>10m</td><td>28.5 MHz</td><td>10.5 m</td><td>2.50 m (8.2 ft)</td></tr>
+            <tr><td>2m</td><td>146 MHz</td><td>2.05 m</td><td>48.8 cm (19.2 in)</td></tr>
+            <tr><td>70cm</td><td>440 MHz</td><td>68.1 cm</td><td>16.2 cm (6.4 in)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Full Electromagnetic Spectrum Reference</h3>
+      <p>The electromagnetic spectrum spans over 15 orders of magnitude in wavelength. This table shows each region with its properties and common applications.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Region</th><th>Wavelength</th><th>Frequency</th><th>Photon Energy</th><th>Key Applications</th></tr></thead>
+          <tbody>
+            <tr><td>Gamma rays</td><td>&lt; 10 pm</td><td>&gt; 30 EHz</td><td>&gt; 124 keV</td><td>Cancer radiotherapy, nuclear imaging (PET), sterilization</td></tr>
+            <tr><td>Hard X-rays</td><td>10–100 pm</td><td>3–30 EHz</td><td>12.4–124 keV</td><td>Medical CT scans, industrial inspection, crystallography</td></tr>
+            <tr><td>Soft X-rays</td><td>0.1–10 nm</td><td>30 PHz–3 EHz</td><td>124 eV–12.4 keV</td><td>Dental X-rays, security scanners, material analysis</td></tr>
+            <tr><td>Extreme UV</td><td>10–121 nm</td><td>2.5–30 PHz</td><td>10.2–124 eV</td><td>Semiconductor lithography (EUV), solar physics</td></tr>
+            <tr><td>UV-C</td><td>100–280 nm</td><td>1.07–3 PHz</td><td>4.43–12.4 eV</td><td>Germicidal lamps, water purification</td></tr>
+            <tr><td>UV-B</td><td>280–315 nm</td><td>952 THz–1.07 PHz</td><td>3.94–4.43 eV</td><td>Vitamin D production, sunburns</td></tr>
+            <tr><td>UV-A</td><td>315–400 nm</td><td>750–952 THz</td><td>3.10–3.94 eV</td><td>Black lights, tanning, photolithography</td></tr>
+            <tr><td style="color:#8B00FF">Violet</td><td>380–450 nm</td><td>668–789 THz</td><td>2.76–3.26 eV</td><td>Blu-ray lasers (405 nm)</td></tr>
+            <tr><td style="color:#0000FF">Blue</td><td>450–485 nm</td><td>618–668 THz</td><td>2.56–2.76 eV</td><td>Blue LEDs, LCD backlights</td></tr>
+            <tr><td style="color:#00CCCC">Cyan</td><td>485–500 nm</td><td>600–618 THz</td><td>2.48–2.56 eV</td><td>Argon laser (488 nm)</td></tr>
+            <tr><td style="color:#00AA00">Green</td><td>500–565 nm</td><td>531–600 THz</td><td>2.19–2.48 eV</td><td>Green laser pointers (532 nm), traffic lights</td></tr>
+            <tr><td style="color:#CCCC00">Yellow</td><td>565–590 nm</td><td>508–531 THz</td><td>2.10–2.19 eV</td><td>Sodium lamps (589 nm), warning lights</td></tr>
+            <tr><td style="color:#FFA500">Orange</td><td>590–625 nm</td><td>480–508 THz</td><td>1.98–2.10 eV</td><td>Neon signs, amber LEDs</td></tr>
+            <tr><td style="color:#FF0000">Red</td><td>625–780 nm</td><td>384–480 THz</td><td>1.59–1.98 eV</td><td>HeNe laser (633 nm), CD/DVD players, fiber optics</td></tr>
+            <tr><td>Near-IR</td><td>780 nm–2.5 μm</td><td>120–384 THz</td><td>0.50–1.59 eV</td><td>Fiber optics (1310/1550 nm), night vision, remote controls</td></tr>
+            <tr><td>Mid-IR</td><td>2.5–25 μm</td><td>12–120 THz</td><td>50–500 meV</td><td>IR spectroscopy, thermal cameras, heat seeking</td></tr>
+            <tr><td>Far-IR</td><td>25 μm–1 mm</td><td>300 GHz–12 THz</td><td>1.2–50 meV</td><td>Terahertz imaging, astronomy</td></tr>
+            <tr><td>Microwave (EHF)</td><td>1–10 mm</td><td>30–300 GHz</td><td>124–1240 μeV</td><td>5G mmWave, satellite, radar</td></tr>
+            <tr><td>Microwave (SHF)</td><td>1–10 cm</td><td>3–30 GHz</td><td>12.4–124 μeV</td><td>WiFi, radar, satellite dishes</td></tr>
+            <tr><td>Microwave (UHF)</td><td>10 cm–1 m</td><td>300 MHz–3 GHz</td><td>1.24–12.4 μeV</td><td>TV, cellular, GPS, Bluetooth</td></tr>
+            <tr><td>Radio (VHF)</td><td>1–10 m</td><td>30–300 MHz</td><td>124–1240 neV</td><td>FM radio, aircraft, amateur radio</td></tr>
+            <tr><td>Radio (HF)</td><td>10–100 m</td><td>3–30 MHz</td><td>12.4–124 neV</td><td>Shortwave radio, amateur radio, aviation</td></tr>
+            <tr><td>Radio (MF)</td><td>100–1000 m</td><td>300 kHz–3 MHz</td><td>1.24–12.4 neV</td><td>AM radio, maritime navigation</td></tr>
+            <tr><td>Radio (LF/VLF)</td><td>1–100 km</td><td>3–300 kHz</td><td>12.4 peV–1.24 neV</td><td>Navigation (LORAN), submarine comms, time signals</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Wireless Technology Frequencies</h3>
+      <p>Common wireless standards and their operating frequencies and wavelengths.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Technology</th><th>Frequency</th><th>Wavelength</th><th>¼ Wave Antenna</th></tr></thead>
+          <tbody>
+            <tr><td>AM Radio</td><td>540–1700 kHz</td><td>176–556 m</td><td>44–139 m</td></tr>
+            <tr><td>FM Radio</td><td>88–108 MHz</td><td>2.78–3.41 m</td><td>69–85 cm</td></tr>
+            <tr><td>GPS (L1)</td><td>1.575 GHz</td><td>19.0 cm</td><td>4.76 cm</td></tr>
+            <tr><td>Bluetooth</td><td>2.4 GHz</td><td>12.5 cm</td><td>3.12 cm</td></tr>
+            <tr><td>WiFi 2.4G</td><td>2.4 GHz</td><td>12.5 cm</td><td>3.12 cm</td></tr>
+            <tr><td>WiFi 5G</td><td>5.0 GHz</td><td>6.0 cm</td><td>1.50 cm</td></tr>
+            <tr><td>WiFi 6E</td><td>6.0 GHz</td><td>5.0 cm</td><td>1.25 cm</td></tr>
+            <tr><td>4G LTE</td><td>700 MHz–2.6 GHz</td><td>11.5–42.8 cm</td><td>2.9–10.7 cm</td></tr>
+            <tr><td>5G Sub-6</td><td>3.5 GHz</td><td>8.6 cm</td><td>2.14 cm</td></tr>
+            <tr><td>5G mmWave</td><td>28 GHz</td><td>10.7 mm</td><td>2.68 mm</td></tr>
+            <tr><td>LoRa</td><td>868/915 MHz</td><td>33–35 cm</td><td>8.2–8.6 cm</td></tr>
+            <tr><td>Starlink</td><td>10.7–12.7 GHz</td><td>2.4–2.8 cm</td><td>0.6–0.7 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Real-World Wavelength Scale Comparisons</h3>
+      <p>Putting wavelengths in perspective by comparing them to familiar objects.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Wavelength</th><th>Wave Type</th><th>Size Comparison</th></tr></thead>
+          <tbody>
+            <tr><td>0.001 nm (1 pm)</td><td>Gamma ray</td><td>Smaller than an atomic nucleus</td></tr>
+            <tr><td>0.1 nm (1 Å)</td><td>X-ray</td><td>Size of a hydrogen atom</td></tr>
+            <tr><td>10 nm</td><td>Extreme UV</td><td>Width of cell membrane</td></tr>
+            <tr><td>400–700 nm</td><td>Visible light</td><td>Smaller than a bacterium (1 μm)</td></tr>
+            <tr><td>10 μm</td><td>Mid-infrared</td><td>Size of a red blood cell</td></tr>
+            <tr><td>1 mm</td><td>Far-IR / microwave</td><td>Thickness of a credit card</td></tr>
+            <tr><td>12.5 cm</td><td>WiFi (2.4 GHz)</td><td>Width of a smartphone</td></tr>
+            <tr><td>3 m</td><td>FM radio (100 MHz)</td><td>Height of a room ceiling</td></tr>
+            <tr><td>78 cm</td><td>Sound: A4 (440 Hz)</td><td>Width of a desk</td></tr>
+            <tr><td>17 m</td><td>Sound: 20 Hz (bass)</td><td>Length of a bowling lane</td></tr>
+            <tr><td>3,945 km</td><td>ELF radio (76 Hz)</td><td>Distance: LA to New York</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Common Laser Wavelengths</h3>
+      <p>Standard laser types and their emission wavelengths, used in industry, medicine, and research.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Laser Type</th><th>Wavelength</th><th>Frequency</th><th>Common Applications</th></tr></thead>
+          <tbody>
+            <tr><td>ArF excimer</td><td>193 nm</td><td>1,553 THz</td><td>Semiconductor lithography, eye surgery (LASIK)</td></tr>
+            <tr><td>KrF excimer</td><td>248 nm</td><td>1,209 THz</td><td>Lithography, micromachining</td></tr>
+            <tr><td>Nitrogen (N2)</td><td>337 nm</td><td>890 THz</td><td>Dye laser pumping, spectroscopy</td></tr>
+            <tr><td>Blu-ray diode</td><td>405 nm</td><td>740 THz</td><td>Data storage, 3D printing</td></tr>
+            <tr><td>Argon-ion</td><td>488 nm</td><td>614 THz</td><td>Confocal microscopy, flow cytometry</td></tr>
+            <tr><td>Nd:YAG (doubled)</td><td>532 nm</td><td>564 THz</td><td>Green laser pointers, LIDAR</td></tr>
+            <tr><td>HeNe</td><td>633 nm</td><td>474 THz</td><td>Alignment, interferometry, holography</td></tr>
+            <tr><td>Ruby</td><td>694 nm</td><td>432 THz</td><td>Tattoo removal, holography</td></tr>
+            <tr><td>GaAs diode</td><td>850 nm</td><td>353 THz</td><td>Short-range fiber optics, CD players</td></tr>
+            <tr><td>Nd:YAG</td><td>1,064 nm</td><td>282 THz</td><td>Cutting, welding, medical surgery</td></tr>
+            <tr><td>Telecom (C-band)</td><td>1,550 nm</td><td>193 THz</td><td>Long-haul fiber optic communications</td></tr>
+            <tr><td>CO2</td><td>10,600 nm</td><td>28.3 THz</td><td>Industrial cutting, engraving, surgery</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Formula Reference</h2>
+      <p>This calculator uses standard physics equations. Here are the formulas with explanations and worked examples.</p>
+
+      <h3>Wave Equation (Wave Basics Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">λ = v / f</div>
+        <div class="formula-description">Wavelength equals wave speed divided by frequency</div>
+      </div>
+      <ul>
+        <li><strong>λ (lambda)</strong> = wavelength in meters (m)</li>
+        <li><strong>v</strong> = wave speed in meters per second (m/s)</li>
+        <li><strong>f</strong> = frequency in Hertz (Hz, cycles per second)</li>
+      </ul>
+      <p><strong>Worked example:</strong> Calculate the wavelength of a 100 MHz FM radio signal.</p>
+      <p>λ = c / f = 299,792,458 m/s ÷ 100,000,000 Hz = <strong>2.998 m ≈ 3 meters</strong></p>
+
+      <h3>De Broglie Equation (De Broglie Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">λ = h / (m × v) = h / p</div>
+        <div class="formula-description">De Broglie wavelength equals Planck's constant divided by momentum</div>
+      </div>
+      <ul>
+        <li><strong>λ</strong> = de Broglie wavelength in meters (m)</li>
+        <li><strong>h</strong> = Planck's constant = 6.62607015 × 10⁻³⁴ J·s</li>
+        <li><strong>m</strong> = particle mass in kilograms (kg)</li>
+        <li><strong>v</strong> = velocity in meters per second (m/s)</li>
+        <li><strong>p</strong> = momentum = m × v (kg·m/s)</li>
+      </ul>
+      <p><strong>Worked example:</strong> Calculate the de Broglie wavelength of an electron traveling at 2 × 10⁶ m/s.</p>
+      <p>p = m × v = 9.109 × 10⁻³¹ kg × 2 × 10⁶ m/s = 1.822 × 10⁻²⁴ kg·m/s</p>
+      <p>λ = h / p = 6.626 × 10⁻³⁴ / 1.822 × 10⁻²⁴ = <strong>3.64 × 10⁻¹⁰ m = 0.364 nm</strong></p>
+
+      <h3>Planck-Einstein Relation (Energy↔Wavelength Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">E = hc / λ = hf</div>
+        <div class="formula-description">Photon energy equals Planck's constant times the speed of light, divided by wavelength</div>
+      </div>
+      <ul>
+        <li><strong>E</strong> = photon energy in joules (J) or electron volts (eV)</li>
+        <li><strong>h</strong> = Planck's constant = 6.626 × 10⁻³⁴ J·s = 4.136 × 10⁻¹⁵ eV·s</li>
+        <li><strong>c</strong> = speed of light = 299,792,458 m/s</li>
+        <li><strong>λ</strong> = wavelength in meters (m)</li>
+        <li><strong>f</strong> = frequency in Hertz (Hz)</li>
+      </ul>
+      <p><strong>Useful constant:</strong> hc = 1240 eV·nm (memorize this for quick calculations!)</p>
+      <p><strong>Worked example:</strong> Calculate the energy of a 620 nm (orange light) photon.</p>
+      <p>E = hc / λ = 1240 eV·nm / 620 nm = <strong>2.0 eV</strong></p>
+
+      <h3>Sound Wavelength (Sound Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">λ = v<sub>sound</sub> / f</div>
+        <div class="formula-description">Same wave equation, using speed of sound instead of light</div>
+      </div>
+      <p>Speed of sound in air: <strong>v = 331.3 + 0.606 × T</strong> (T in °C)</p>
+      <p><strong>Worked example:</strong> Calculate the wavelength of a 1000 Hz tone in air at 25°C.</p>
+      <p>v = 331.3 + 0.606 × 25 = 346.5 m/s</p>
+      <p>λ = 346.5 / 1000 = <strong>0.347 m = 34.7 cm</strong></p>
+
+      <h3>Antenna Length (Antenna Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">L = (λ × VF) / n</div>
+        <div class="formula-description">Physical antenna length with velocity factor adjustment</div>
+      </div>
+      <ul>
+        <li><strong>L</strong> = physical antenna length in meters</li>
+        <li><strong>λ</strong> = free-space wavelength = c / f</li>
+        <li><strong>VF</strong> = velocity factor (typically 0.95 for wire, 0.66 for coax)</li>
+        <li><strong>n</strong> = divisor (4 for ¼ wave, 2 for ½ wave, 1 for full wave)</li>
+      </ul>
+      <p><strong>Worked example:</strong> Calculate a ½ wave dipole for 14.2 MHz with VF = 0.95.</p>
+      <p>λ = 299,792,458 / 14,200,000 = 21.11 m</p>
+      <p>L = (21.11 × 0.95) / 2 = <strong>10.03 m (32.9 ft)</strong></p>
+
+      <h3>Wavenumber Conversions (Wavenumber Tab)</h3>
+      <div class="formula-box">
+        <div class="formula">k = 1/λ (spectroscopic) &nbsp;&nbsp; k = 2π/λ (angular)</div>
+        <div class="formula-description">Wavenumber is the spatial frequency of a wave</div>
+      </div>
+      <ul>
+        <li><strong>k (spectroscopic)</strong> = wavenumber in m⁻¹ or cm⁻¹</li>
+        <li><strong>k (angular)</strong> = angular wavenumber in rad/m</li>
+        <li><strong>λ</strong> = wavelength</li>
+      </ul>
+      <p><strong>Worked example:</strong> Convert 500 nm to wavenumber.</p>
+      <p>k = 1 / (500 × 10⁻⁹ m) = 2 × 10⁶ m⁻¹ = <strong>20,000 cm⁻¹</strong></p>
+      <p>k (angular) = 2π × 2 × 10⁶ = <strong>1.26 × 10⁷ rad/m</strong></p>
+    </section>
+
+    <section class="content-section">
+      <h2>Understanding Your Results</h2>
+      <p>After calculating, you may wonder: "Is this result reasonable?" Here's how to interpret results from each tab.</p>
+
+      <h3>Wave Basics Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>Wavelength:</strong> The physical distance between wave peaks. For EM waves, this determines how the wave interacts with matter</li>
+        <li><strong>Frequency:</strong> How many wave cycles pass a point per second. Higher frequency = more energy (for photons)</li>
+        <li><strong>EM Classification:</strong> Shows where your wave falls on the electromagnetic spectrum</li>
+      </ul>
+      <p><strong>Sanity checks:</strong></p>
+      <ul>
+        <li>Radio waves: wavelengths > 1 m, frequencies < 300 MHz</li>
+        <li>Visible light: wavelengths 400-700 nm, frequencies 430-750 THz</li>
+        <li>X-rays: wavelengths < 10 nm, frequencies > 30 PHz</li>
+        <li>If your EM wave has a wavelength in kilometers, it's very low frequency radio (VLF)</li>
+        <li>If your wavelength is in picometers, you're in the X-ray/gamma ray range</li>
+      </ul>
+
+      <h3>De Broglie Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>De Broglie wavelength:</strong> The scale at which quantum wave behavior becomes significant</li>
+        <li><strong>Momentum:</strong> The classical momentum (mass × velocity) of the particle</li>
+      </ul>
+      <p><strong>Typical ranges:</strong></p>
+      <ul>
+        <li>Electrons at typical lab velocities (10⁶ m/s): λ ≈ 0.7 nm</li>
+        <li>Electrons in electron microscopes: λ ≈ 0.01-0.1 nm (much smaller than visible light)</li>
+        <li>Thermal neutrons: λ ≈ 0.1-0.2 nm (useful for diffraction studies)</li>
+        <li>Macroscopic objects: λ is so small it's unmeasurable (quantum effects invisible)</li>
+      </ul>
+      <p><strong>When results matter:</strong> De Broglie wavelengths are significant when comparable to the size of structures being probed (atoms ≈ 0.1-0.3 nm, atomic spacing in crystals ≈ 0.2-0.5 nm).</p>
+
+      <h3>Energy↔Wavelength Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>Photon energy:</strong> The amount of energy a single photon carries. Higher energy photons can break chemical bonds or ionize atoms</li>
+        <li><strong>Wavelength:</strong> Inversely related to energy—shorter wavelengths carry more energy</li>
+      </ul>
+      <p><strong>Reference points:</strong></p>
+      <ul>
+        <li>Chemical bond energies: 1-10 eV (this is why UV and X-rays can damage DNA)</li>
+        <li>Visible light: 1.7-3.1 eV (not enough to break most bonds)</li>
+        <li>Infrared: < 1.7 eV (causes molecular vibrations, perceived as heat)</li>
+        <li>X-rays: 100 eV - 100 keV (ionizing radiation)</li>
+        <li>Gamma rays: > 100 keV (highly penetrating, used in cancer treatment)</li>
+      </ul>
+
+      <h3>Sound Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>Wavelength:</strong> The physical size of sound waves—important for acoustic design</li>
+        <li><strong>Quarter-wavelength:</strong> Key dimension for acoustic treatment. Bass traps need thickness ~¼λ to absorb effectively</li>
+        <li><strong>Musical note:</strong> Helps identify the pitch corresponding to your frequency</li>
+      </ul>
+      <p><strong>Practical ranges:</strong></p>
+      <ul>
+        <li>Bass frequencies (20-200 Hz): wavelengths 1.7-17 m (difficult to control in small rooms)</li>
+        <li>Midrange (200-2000 Hz): wavelengths 17 cm - 1.7 m</li>
+        <li>Treble (2000-20000 Hz): wavelengths 1.7-17 cm (easily absorbed/reflected)</li>
+        <li>Ultrasound (>20 kHz): wavelengths < 1.7 cm (used in medical imaging)</li>
+      </ul>
+
+      <h3>Antenna Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>Physical length:</strong> The actual length to cut your antenna element</li>
+        <li><strong>Velocity factor adjustment:</strong> Real antennas are shorter than the theoretical free-space calculation due to end effects and conductor properties</li>
+      </ul>
+      <p><strong>Practical considerations:</strong></p>
+      <ul>
+        <li>The calculated length is a starting point; final tuning requires an antenna analyzer</li>
+        <li>¼ wave antennas need a ground plane (radials or car body)</li>
+        <li>½ wave dipoles are balanced; feed point impedance is ~73Ω</li>
+        <li>Higher frequencies = shorter antennas (easier to build)</li>
+        <li>HF antennas (3-30 MHz) can be physically large; consider space constraints</li>
+      </ul>
+
+      <h3>Wavenumber Results</h3>
+      <p><strong>What the numbers mean:</strong></p>
+      <ul>
+        <li><strong>Spectroscopic wavenumber (cm⁻¹):</strong> Number of wavelengths per centimeter. Standard unit in infrared spectroscopy</li>
+        <li><strong>Angular wavenumber (rad/m):</strong> Related to spatial frequency; appears in wave equations</li>
+      </ul>
+      <p><strong>Typical ranges in spectroscopy:</strong></p>
+      <ul>
+        <li>Far-IR / THz: 10-400 cm⁻¹</li>
+        <li>Mid-IR (most common for organic chemistry): 400-4000 cm⁻¹</li>
+        <li>Near-IR: 4000-14000 cm⁻¹</li>
+        <li>Visible: 14000-25000 cm⁻¹</li>
+        <li>UV: 25000-50000 cm⁻¹</li>
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Comparison: Electromagnetic vs. Sound vs. Matter Waves</h2>
+      <p>This calculator handles three fundamentally different types of waves. Understanding their differences helps you choose the right calculation.</p>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Property</th><th>EM Waves</th><th>Sound Waves</th><th>Matter Waves</th></tr></thead>
+          <tbody>
+            <tr><td><strong>What oscillates</strong></td><td>Electric and magnetic fields</td><td>Pressure in medium</td><td>Quantum probability amplitude</td></tr>
+            <tr><td><strong>Requires medium</strong></td><td>No (travels through vacuum)</td><td>Yes (air, water, solid)</td><td>No (quantum phenomenon)</td></tr>
+            <tr><td><strong>Typical speed</strong></td><td>299,792,458 m/s (in vacuum)</td><td>343 m/s in air</td><td>Particle-dependent</td></tr>
+            <tr><td><strong>Speed varies with</strong></td><td>Medium (slower in glass, water)</td><td>Medium, temperature</td><td>Particle velocity</td></tr>
+            <tr><td><strong>Wavelength range</strong></td><td>10⁻¹² m to 10⁴ m</td><td>0.017 m to 17 m (audible)</td><td>10⁻¹² m to 10⁻⁹ m (typical)</td></tr>
+            <tr><td><strong>Formula</strong></td><td>λ = c/f</td><td>λ = v<sub>sound</sub>/f</td><td>λ = h/(mv)</td></tr>
+            <tr><td><strong>Governing equation</strong></td><td>Maxwell's equations</td><td>Wave equation in fluids</td><td>Schrödinger equation</td></tr>
+            <tr><td><strong>Applications</strong></td><td>Radio, light, X-rays</td><td>Music, sonar, ultrasound</td><td>Electron microscopy, diffraction</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Key insight:</strong> The fundamental wave relationship λ = v/f applies to both EM and sound waves, but the "velocity" means very different things. For matter waves, the de Broglie relation λ = h/p is a quantum mechanical result with no classical analogue.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Related Guides</h2>
+      <p>Dive deeper into wave physics with our comprehensive guides. Each article expands on the concepts used in this calculator.</p>
+      <div class="blog-grid">
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Wave Physics</p><h3><a href="/blog/wavelength-formula-explained/">Wavelength Formula Explained (λ = v/f)</a></h3><p>Master the fundamental wave equation with detailed derivations, examples, and applications across different wave types.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Reference</p><h3><a href="/blog/electromagnetic-spectrum-wavelengths/">Electromagnetic Spectrum Wavelengths</a></h3><p>Complete reference guide to the EM spectrum from gamma rays to radio waves, with wavelength ranges and applications.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Quantum Physics</p><h3><a href="/blog/de-broglie-wavelength-equation/">De Broglie Wavelength Equation Explained</a></h3><p>Understand wave-particle duality and learn how to calculate the quantum wavelength of electrons and other particles.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Photonics</p><h3><a href="/blog/photon-energy-wavelength-calculator/">Photon Energy and Wavelength (E = hc/λ)</a></h3><p>The Planck-Einstein relation explained: how photon energy relates to wavelength and frequency.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Acoustics</p><h3><a href="/blog/sound-wavelength-frequency-guide/">Sound Wave Wavelength & Frequency</a></h3><p>Calculate acoustic wavelengths in air, water, and other media. Includes temperature effects and musical applications.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">RF Engineering</p><h3><a href="/blog/quarter-wavelength-antenna-calculator/">Quarter Wavelength Antenna Calculator</a></h3><p>Design antennas for any frequency band with velocity factor corrections and practical construction tips.</p></div></article>
+      </div>
+      <p style="margin-top:1.5rem;text-align:center;"><a href="/blog/" style="color:var(--primary);font-weight:600;">View All Articles →</a></p>
+    </section>
+
+    <section class="content-section">
+      <h2>More Physics Resources</h2>
+      <p>Expand your understanding with these additional guides covering related topics:</p>
+      <div class="blog-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Conversions</p><h3><a href="/blog/frequency-to-wavelength-conversion/">Frequency to Wavelength Conversion Guide</a></h3><p>Step-by-step conversion methods with unit handling tips.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Spectroscopy</p><h3><a href="/blog/wavenumber-wavelength-conversion/">Wavenumber to Wavelength Conversion</a></h3><p>Essential for IR and Raman spectroscopy applications.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Fundamentals</p><h3><a href="/blog/speed-of-light-wavelength-frequency/">Speed of Light, Wavelength & Frequency</a></h3><p>How c = λf connects these fundamental quantities.</p></div></article>
+        <article class="blog-card"><div class="blog-card-content"><p class="blog-card-meta">Optics</p><h3><a href="/blog/visible-light-wavelength-colors/">Visible Light Wavelengths and Colors</a></h3><p>The physics of color perception and spectral ranges.</p></div></article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">What is the wavelength formula?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>The wavelength formula is <strong>λ = v/f</strong>, where λ (lambda) is wavelength in meters, v is wave speed in m/s, and f is frequency in Hz. For electromagnetic waves like light, this becomes λ = c/f where c is the speed of light (299,792,458 m/s). This fundamental relationship shows that wavelength and frequency are inversely proportional—higher frequencies have shorter wavelengths. Learn more in our <a href="/blog/wavelength-formula-explained/">complete guide to the wavelength formula</a>.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do you convert frequency to wavelength?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>To convert frequency to wavelength, divide the wave speed by the frequency: λ = v/f. For electromagnetic waves in vacuum, use the speed of light (c = 299,792,458 m/s). For example, 500 THz light has wavelength: 299,792,458 ÷ (500 × 10¹²) = 600 nm (orange light). Remember to convert frequency to Hz and wavelength to meters when using SI units. Our <a href="/blog/frequency-to-wavelength-conversion/">frequency to wavelength conversion guide</a> covers unit conversions in detail.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is the de Broglie wavelength?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>The de Broglie wavelength describes the quantum mechanical wave nature of matter. Every moving particle has an associated wavelength calculated as λ = h/p = h/(mv), where h is Planck's constant (6.626 × 10⁻³⁴ J·s), m is mass, and v is velocity. Faster or heavier particles have shorter wavelengths. This wave behavior is significant for subatomic particles but negligible for macroscopic objects. Read our <a href="/blog/de-broglie-wavelength-equation/">de Broglie wavelength guide</a> for applications in electron microscopy and quantum physics.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is the relationship between photon energy and wavelength?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Photon energy and wavelength are inversely related through the Planck-Einstein equation: E = hc/λ, where h is Planck's constant and c is the speed of light. This can be simplified to E(eV) = 1240/λ(nm). Shorter wavelengths (like X-rays and gamma rays) carry more energy than longer wavelengths (like radio waves). This explains why UV light can cause sunburn while visible light doesn't—UV photons have enough energy to damage DNA. See our <a href="/blog/photon-energy-wavelength-calculator/">photon energy guide</a> for more details.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do you calculate sound wavelength?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Sound wavelength uses the same formula λ = v/f, but with the speed of sound instead of light. In air at 20°C, sound travels at about 343 m/s. So a 440 Hz tone (A4) has a wavelength of 343 ÷ 440 = 0.78 m. Sound speed varies with temperature (v = 331.3 + 0.606×T in air) and is much faster in water (1480 m/s) and steel (5960 m/s). Our <a href="/blog/sound-wavelength-frequency-guide/">sound wavelength guide</a> covers acoustic applications.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What are the wavelengths of visible light colors?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Visible light spans approximately 380-780 nm. Violet light has the shortest wavelengths (380-450 nm), followed by blue (450-485 nm), cyan (485-500 nm), green (500-565 nm), yellow (565-590 nm), orange (590-625 nm), and red (625-780 nm). Each color corresponds to a specific frequency range and photon energy. Our calculator automatically identifies colors for visible wavelengths. Explore the full <a href="/blog/visible-light-wavelength-colors/">visible light wavelength and color guide</a>.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do I calculate antenna length for a specific frequency?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>First calculate the wavelength: λ = c/f where c = 299,792,458 m/s. Then divide by the antenna type factor: ¼ wave = λ/4, ½ wave dipole = λ/2, full wave = λ. Finally, multiply by the velocity factor (typically 0.95 for wire, 0.66 for coax) to get the physical length. For example, a ¼ wave antenna at 146 MHz: λ = 2.05 m, ¼ wave = 51.3 cm, with VF=0.95 gives 48.8 cm. See our <a href="/blog/quarter-wavelength-antenna-calculator/">antenna calculator guide</a> for detailed instructions.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is wavenumber and why is it used?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Wavenumber (k) is the reciprocal of wavelength: k = 1/λ, typically expressed in cm⁻¹ for spectroscopy. It's directly proportional to energy (unlike wavelength which is inversely proportional), making it convenient for comparing spectral features. The angular wavenumber k = 2π/λ (in rad/m) appears in wave equations. Infrared spectroscopy commonly uses wavenumbers, with the mid-IR range spanning 400-4000 cm⁻¹. Learn more in our <a href="/blog/wavenumber-wavelength-conversion/">wavenumber conversion guide</a>.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How accurate is this calculator?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>This calculator uses the official SI values for physical constants: speed of light (299,792,458 m/s, exact by definition), Planck's constant (6.62607015 × 10⁻³⁴ J·s, exact by 2019 SI redefinition), and CODATA values for particle masses. Results are accurate for educational and practical applications. However, for professional or safety-critical work, always verify calculations independently. The de Broglie calculator uses non-relativistic equations, so results become approximate for particles above ~10% of light speed.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is the electromagnetic spectrum?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>The electromagnetic spectrum encompasses all types of electromagnetic radiation, arranged by wavelength or frequency. From shortest to longest wavelength: gamma rays (&lt;10 pm), X-rays (10 pm–10 nm), ultraviolet (10–400 nm), visible light (400–700 nm), infrared (700 nm–1 mm), microwaves (1 mm–1 m), and radio waves (&gt;1 m). All EM waves travel at the speed of light in vacuum but have vastly different properties and applications. Explore our complete <a href="/blog/electromagnetic-spectrum-wavelengths/">electromagnetic spectrum reference guide</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="callout-box" style="background:linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);border-left:4px solid #10b981;padding:1rem 1.25rem;border-radius:0.5rem;margin-top:1.5rem;">
+      <h4 style="margin:0 0 0.5rem;font-size:0.95rem;color:#065f46;">Did You Know?</h4>
+      <p style="margin:0;font-size:0.9rem;">The wavelength of visible light is incredibly small—about 400-700 billionths of a meter. Yet radio waves can have wavelengths measured in kilometers. Both are electromagnetic radiation traveling at the same speed (c), differing only in frequency. At the other extreme, the de Broglie wavelength of a baseball moving at 40 m/s is about 10⁻³⁴ meters—far too small to ever observe quantum effects in everyday objects!</p>
+    </div>
+
+    <p style="text-align:center;color:var(--gray-500);font-size:0.85rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--border-color);">Calculator last updated: January 2026 · Data verified against CODATA 2018 and 2019 SI definitions</p>
+  </div></main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span>Wavelength Calculator</span></a><p>Free physics calculator for wavelength, frequency, energy, and wave conversions.</p></div>
+      <div class="footer-nav"><h4>Links</h4><ul><li><a href="/">Calculator</a></li><li><a href="/blog/">Articles</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div class="footer-nav"><h4>Resources</h4><ul><li><a href="/blog/wavelength-formula-explained/">Wavelength Formula</a></li><li><a href="/blog/de-broglie-wavelength-equation/">De Broglie Equation</a></li><li><a href="/blog/electromagnetic-spectrum-wavelengths/">EM Spectrum</a></li></ul></div>
+      <div class="footer-nav"><h4>Legal</h4><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025-2026 Wavelength Calculator. All rights reserved.</p></div>
+  </div></footer>
+  <script src="/assets/js/calculator.js"></script>
+</body>
+</html>

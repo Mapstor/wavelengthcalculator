@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quarter Wavelength Antenna Calculator: Design Guide for Radio Antennas | Wavelength Calculator</title>
+  <meta name="description" content="Calculate quarter-wave, half-wave, and full-wave antenna lengths for any frequency. Learn antenna design formulas with velocity factor corrections for Ham radio, WiFi, and other RF applications.">
+  <link rel="canonical" href="https://wavelengthcalculator.org/blog/quarter-wavelength-antenna-calculator/">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="/assets/images/favicon/favicon-192x192.png">
+  <meta property="og:image" content="https://wavelengthcalculator.org/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Quarter Wavelength Antenna Calculator: Design Guide for Radio Antennas",
+    "description": "Calculate quarter-wave, half-wave, and full-wave antenna lengths for any frequency with velocity factor corrections.",
+    "author": {"@type": "Organization", "name": "Wavelength Calculator"},
+    "publisher": {"@type": "Organization", "name": "Wavelength Calculator"},
+    "datePublished": "2026-01-27",
+    "dateModified": "2026-01-27"
+  }
+  </script>
+</head>
+<body>
+  <header class="header"><div class="container"><div class="header-inner">
+    <a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span>Wavelength Calculator</span></a>
+    <nav class="nav-desktop"><a href="/">Calculator</a><a href="/blog/" class="active">Articles</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+  </div></div></header>
+
+  <main><div class="container content-narrow">
+    <article>
+      <h1>Quarter Wavelength Antenna Calculator: Design Guide for Radio Antennas</h1>
+      <p class="intro-text">Antenna length calculations are fundamental to radio communication. Whether you're building a ham radio antenna, designing a WiFi system, or working with any RF application, understanding wavelength-based antenna sizing is essential. This guide covers quarter-wave, half-wave, and full-wave antenna calculations with practical design considerations.</p>
+
+      <section class="content-section">
+        <h2>Basic Antenna Length Formulas</h2>
+        <p>Radio antennas are sized based on the wavelength of the operating frequency. The fundamental relationship is:</p>
+
+        <div class="formula-box">
+          <div class="formula">λ = c / f</div>
+          <div class="formula-description">Wavelength = Speed of light ÷ Frequency</div>
+        </div>
+
+        <p>Where:</p>
+        <ul>
+          <li><strong>λ (lambda)</strong> = wavelength in meters</li>
+          <li><strong>c</strong> = speed of light = 299,792,458 m/s ≈ 300,000,000 m/s</li>
+          <li><strong>f</strong> = frequency in hertz (Hz)</li>
+        </ul>
+
+        <p>For practical antenna calculations using frequency in MHz:</p>
+
+        <div class="formula-box">
+          <div class="formula">λ (meters) = 300 / f (MHz)</div>
+          <div class="formula-description">Simplified formula using c ≈ 300,000 km/s</div>
+        </div>
+
+        <p>Or in feet:</p>
+        <div class="formula-box">
+          <div class="formula">λ (feet) = 984 / f (MHz)</div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Antenna Types by Wavelength Fraction</h2>
+
+        <h3>Quarter-Wave (λ/4) Antenna</h3>
+        <p>The quarter-wave vertical is one of the most common antenna types. It consists of a vertical radiating element over a ground plane.</p>
+
+        <div class="formula-box">
+          <div class="formula">L = 75 / f (MHz) meters</div>
+          <div class="formula-description">Quarter-wave length in meters</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">L = 246 / f (MHz) feet</div>
+          <div class="formula-description">Quarter-wave length in feet</div>
+        </div>
+
+        <p><strong>Characteristics:</strong></p>
+        <ul>
+          <li>Impedance: Approximately 36 ohms over perfect ground</li>
+          <li>Radiation pattern: Omnidirectional in the horizontal plane</li>
+          <li>Gain: Approximately 0-2 dBi depending on ground quality</li>
+          <li>Requires a ground plane (radials, metal surface, or counterpoise)</li>
+        </ul>
+
+        <h3>Half-Wave (λ/2) Dipole</h3>
+        <p>The half-wave dipole is the fundamental antenna, consisting of two quarter-wave elements fed at the center.</p>
+
+        <div class="formula-box">
+          <div class="formula">L = 150 / f (MHz) meters</div>
+          <div class="formula-description">Half-wave length in meters</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">L = 492 / f (MHz) feet</div>
+          <div class="formula-description">Half-wave length in feet</div>
+        </div>
+
+        <p><strong>Characteristics:</strong></p>
+        <ul>
+          <li>Impedance: Approximately 73 ohms (good match to 75-ohm cable)</li>
+          <li>Radiation pattern: Figure-8 pattern perpendicular to the wire</li>
+          <li>Gain: 2.15 dBi</li>
+          <li>No ground plane required</li>
+        </ul>
+
+        <h3>Full-Wave (λ) Loop</h3>
+        <p>A full-wave loop antenna has a perimeter equal to one wavelength.</p>
+
+        <div class="formula-box">
+          <div class="formula">L = 300 / f (MHz) meters</div>
+          <div class="formula-description">Full-wave loop perimeter in meters</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">L = 984 / f (MHz) feet</div>
+          <div class="formula-description">Full-wave loop perimeter in feet</div>
+        </div>
+
+        <p><strong>Characteristics:</strong></p>
+        <ul>
+          <li>Impedance: Approximately 100-120 ohms (depends on shape)</li>
+          <li>Gain: About 1 dB more than a dipole</li>
+          <li>Can be configured as horizontal, vertical, or delta loop</li>
+          <li>Lower noise pickup than dipoles</li>
+        </ul>
+
+        <h3>5/8 Wave Vertical</h3>
+        <p>A popular mobile and base antenna offering more gain than a quarter-wave.</p>
+
+        <div class="formula-box">
+          <div class="formula">L = 187.5 / f (MHz) meters</div>
+          <div class="formula-description">5/8-wave length in meters</div>
+        </div>
+
+        <p><strong>Characteristics:</strong></p>
+        <ul>
+          <li>Gain: About 3-4 dB over quarter-wave</li>
+          <li>Requires matching network (impedance not 50 ohms)</li>
+          <li>Lower radiation angle (better for distance)</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Velocity Factor Correction</h2>
+        <p>Real antennas use conductors with finite diameter and materials other than free space, which affects the electrical length. The velocity factor (VF) accounts for this:</p>
+
+        <div class="formula-box">
+          <div class="formula">L_actual = L_theoretical × VF</div>
+          <div class="formula-description">Actual length = Theoretical length × Velocity Factor</div>
+        </div>
+
+        <h3>Typical Velocity Factors</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Antenna/Cable Type</th><th>Velocity Factor</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Thin wire in free space</td><td>0.95 - 0.98</td></tr>
+              <tr><td>Thick wire/tubing (HF)</td><td>0.90 - 0.95</td></tr>
+              <tr><td>Insulated wire</td><td>0.93 - 0.97</td></tr>
+              <tr><td>Standard coax (RG-58, RG-8)</td><td>0.66</td></tr>
+              <tr><td>Foam coax</td><td>0.78 - 0.82</td></tr>
+              <tr><td>Open wire ladder line</td><td>0.95</td></tr>
+              <tr><td>300-ohm twin lead</td><td>0.82</td></tr>
+              <tr><td>Printed circuit trace</td><td>0.50 - 0.70</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>For a wire antenna in free space, a commonly used velocity factor is 0.95, giving these practical formulas:</p>
+
+        <h3>Corrected Antenna Formulas (VF = 0.95)</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Antenna Type</th><th>Length (meters)</th><th>Length (feet)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Quarter-wave (λ/4)</td><td>71.25 / f (MHz)</td><td>234 / f (MHz)</td></tr>
+              <tr><td>Half-wave (λ/2)</td><td>142.5 / f (MHz)</td><td>468 / f (MHz)</td></tr>
+              <tr><td>Full-wave (λ)</td><td>285 / f (MHz)</td><td>936 / f (MHz)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The formula <strong>468/f (feet)</strong> for a half-wave dipole is one of the most widely used in amateur radio.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Worked Examples</h2>
+
+        <h3>Example 1: 2-Meter Ham Radio (146 MHz)</h3>
+        <p><strong>Problem:</strong> Calculate antenna lengths for the 2-meter amateur band at 146 MHz.</p>
+
+        <p><strong>Solution:</strong></p>
+        <p>Full wavelength: λ = 300/146 = 2.05 m</p>
+        <ul>
+          <li><strong>Quarter-wave vertical:</strong> 2.05/4 × 0.95 = 0.487 m = 48.7 cm (19.2 inches)</li>
+          <li><strong>Half-wave dipole:</strong> 2.05/2 × 0.95 = 0.975 m = 97.5 cm (38.4 inches total)</li>
+          <li><strong>Each dipole element:</strong> 48.7 cm (19.2 inches)</li>
+        </ul>
+
+        <p>Using the simplified formula: 468/146 = 3.21 feet = 38.5 inches total dipole length ✓</p>
+
+        <h3>Example 2: WiFi 2.4 GHz Antenna</h3>
+        <p><strong>Problem:</strong> Design a quarter-wave antenna for 2.4 GHz WiFi.</p>
+
+        <p><strong>Solution:</strong></p>
+        <p>Full wavelength: λ = 300/2400 = 0.125 m = 12.5 cm</p>
+        <p>Quarter-wave: 12.5/4 × 0.95 = 2.97 cm ≈ 3.0 cm (1.2 inches)</p>
+
+        <p>This explains why WiFi antennas are relatively small compared to HF antennas.</p>
+
+        <h3>Example 3: FM Radio (100 MHz)</h3>
+        <p><strong>Problem:</strong> What length is a half-wave FM radio antenna?</p>
+
+        <p><strong>Solution:</strong></p>
+        <p>Full wavelength: λ = 300/100 = 3.0 m</p>
+        <p>Half-wave: 3.0/2 × 0.95 = 1.425 m ≈ 1.43 m (4.7 feet)</p>
+
+        <p>This is why FM car antennas are about 75 cm (quarter-wave) mounted on the car body as a ground plane.</p>
+
+        <h3>Example 4: 40-Meter Ham Band (7.1 MHz)</h3>
+        <p><strong>Problem:</strong> Design a half-wave dipole for 7.1 MHz.</p>
+
+        <p><strong>Solution:</strong></p>
+        <p>Using the 468 formula: L = 468/7.1 = 65.9 feet total</p>
+        <p>Each leg: 65.9/2 = 33.0 feet (10.1 meters)</p>
+
+        <p>Using the metric formula: L = 142.5/7.1 = 20.1 meters total</p>
+
+        <h3>Example 5: CB Radio (27.185 MHz)</h3>
+        <p><strong>Problem:</strong> Calculate antenna lengths for CB channel 19 (27.185 MHz).</p>
+
+        <p><strong>Solution:</strong></p>
+        <ul>
+          <li><strong>Full wavelength:</strong> 300/27.185 = 11.04 m</li>
+          <li><strong>Half-wave dipole:</strong> 468/27.185 = 17.2 feet (5.24 m)</li>
+          <li><strong>Quarter-wave vertical:</strong> 234/27.185 = 8.6 feet (2.62 m)</li>
+          <li><strong>5/8-wave:</strong> 187.5 × 0.95/27.185 = 6.55 m (21.5 feet)</li>
+        </ul>
+
+        <h3>Example 6: 5G mmWave (28 GHz)</h3>
+        <p><strong>Problem:</strong> What is the quarter-wave antenna length for 28 GHz 5G?</p>
+
+        <p><strong>Solution:</strong></p>
+        <p>Full wavelength: λ = 300/28,000 = 0.0107 m = 10.7 mm</p>
+        <p>Quarter-wave: 10.7/4 × 0.95 = 2.54 mm (0.1 inch)</p>
+
+        <p>At mmWave frequencies, antennas become tiny and are typically integrated into circuit boards.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequency Band Reference Table</h2>
+        <p>Here are wavelengths and common antenna dimensions for major radio bands:</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Band/Application</th><th>Frequency</th><th>Wavelength</th><th>λ/4 Length</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>160m Ham</td><td>1.9 MHz</td><td>158 m</td><td>37.5 m (123 ft)</td></tr>
+              <tr><td>80m Ham</td><td>3.6 MHz</td><td>83 m</td><td>19.8 m (65 ft)</td></tr>
+              <tr><td>40m Ham</td><td>7.1 MHz</td><td>42 m</td><td>10.0 m (33 ft)</td></tr>
+              <tr><td>20m Ham</td><td>14.2 MHz</td><td>21 m</td><td>5.0 m (16.5 ft)</td></tr>
+              <tr><td>CB Radio</td><td>27 MHz</td><td>11 m</td><td>2.6 m (8.6 ft)</td></tr>
+              <tr><td>10m Ham</td><td>28.5 MHz</td><td>10.5 m</td><td>2.5 m (8.2 ft)</td></tr>
+              <tr><td>6m Ham</td><td>50 MHz</td><td>6 m</td><td>1.4 m (4.7 ft)</td></tr>
+              <tr><td>VHF-Lo TV (Ch 2-6)</td><td>55-88 MHz</td><td>3.4-5.5 m</td><td>0.8-1.3 m</td></tr>
+              <tr><td>FM Broadcast</td><td>88-108 MHz</td><td>2.8-3.4 m</td><td>66-80 cm</td></tr>
+              <tr><td>VHF Aircraft</td><td>118-137 MHz</td><td>2.2-2.5 m</td><td>52-60 cm</td></tr>
+              <tr><td>2m Ham</td><td>146 MHz</td><td>2.05 m</td><td>49 cm (19 in)</td></tr>
+              <tr><td>VHF Marine</td><td>156-162 MHz</td><td>1.9 m</td><td>45 cm (18 in)</td></tr>
+              <tr><td>UHF TV</td><td>470-698 MHz</td><td>43-64 cm</td><td>10-15 cm</td></tr>
+              <tr><td>70cm Ham</td><td>440 MHz</td><td>68 cm</td><td>16 cm (6.4 in)</td></tr>
+              <tr><td>Cellular 850</td><td>850 MHz</td><td>35 cm</td><td>8.4 cm (3.3 in)</td></tr>
+              <tr><td>GPS L1</td><td>1575 MHz</td><td>19 cm</td><td>4.5 cm (1.8 in)</td></tr>
+              <tr><td>Cellular 1900</td><td>1900 MHz</td><td>16 cm</td><td>3.7 cm (1.5 in)</td></tr>
+              <tr><td>WiFi 2.4 GHz</td><td>2450 MHz</td><td>12.2 cm</td><td>2.9 cm (1.2 in)</td></tr>
+              <tr><td>WiFi 5 GHz</td><td>5800 MHz</td><td>5.2 cm</td><td>1.2 cm (0.5 in)</td></tr>
+              <tr><td>5G mmWave</td><td>28 GHz</td><td>10.7 mm</td><td>2.5 mm (0.1 in)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Antenna Design Considerations</h2>
+
+        <h3>Wire Diameter Effects</h3>
+        <p>Thicker antenna elements have lower velocity factors and wider bandwidth:</p>
+        <ul>
+          <li>Thin wire (#14 AWG): VF ≈ 0.97-0.98</li>
+          <li>Medium wire (#10 AWG): VF ≈ 0.96</li>
+          <li>Heavy wire (#6 AWG): VF ≈ 0.95</li>
+          <li>Aluminum tubing (1 inch): VF ≈ 0.92-0.94</li>
+        </ul>
+        <p>For narrowband applications, start with the standard formulas and trim to resonance. For broadband applications, use slightly larger diameter elements.</p>
+
+        <h3>Height Above Ground</h3>
+        <p>Antenna height affects radiation pattern and efficiency:</p>
+        <ul>
+          <li><strong>λ/4 height:</strong> Maximum low-angle radiation (good for DX)</li>
+          <li><strong>λ/2 height:</strong> Good all-around pattern</li>
+          <li><strong>λ height:</strong> Very low angle radiation</li>
+          <li><strong>Below λ/4:</strong> Ground losses increase, efficiency decreases</li>
+        </ul>
+
+        <h3>Ground Plane Requirements</h3>
+        <p>Quarter-wave verticals require a ground plane for proper operation:</p>
+        <ul>
+          <li><strong>Ideal:</strong> 4+ radials each λ/4 long, at ground level</li>
+          <li><strong>Elevated:</strong> 4 radials angled down 45° work well</li>
+          <li><strong>Vehicle mount:</strong> Car roof acts as ground plane</li>
+          <li><strong>No ground plane:</strong> Use a half-wave vertical instead</li>
+        </ul>
+
+        <h3>Bandwidth Considerations</h3>
+        <p>Antenna bandwidth depends on the length-to-diameter ratio:</p>
+        <ul>
+          <li>Thin antennas have narrow bandwidth (high Q)</li>
+          <li>Fat antennas have wide bandwidth (low Q)</li>
+          <li>Folded dipoles have about 4× the bandwidth of standard dipoles</li>
+        </ul>
+
+        <p>Typical 2:1 SWR bandwidths:</p>
+        <ul>
+          <li>Wire dipole (thin): 2-3% of center frequency</li>
+          <li>Tubing dipole: 5-8% of center frequency</li>
+          <li>Folded dipole: 8-15% of center frequency</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Matching and Feed Systems</h2>
+
+        <h3>Antenna Impedances</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Antenna Type</th><th>Typical Impedance</th><th>Best Feed</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Quarter-wave vertical</td><td>36 ohms</td><td>50-ohm with slight mismatch</td></tr>
+              <tr><td>Half-wave dipole</td><td>73 ohms</td><td>75-ohm cable or 50-ohm with balun</td></tr>
+              <tr><td>Folded dipole</td><td>292 ohms</td><td>300-ohm twin lead or 4:1 balun</td></tr>
+              <tr><td>Full-wave loop</td><td>100-120 ohms</td><td>75-ohm or matching transformer</td></tr>
+              <tr><td>5/8-wave vertical</td><td>~50 ohms</td><td>Requires matching network</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Baluns and Ununs</h3>
+        <p>Balanced antennas (dipoles) fed with unbalanced lines (coax) need a balun:</p>
+        <ul>
+          <li><strong>1:1 current balun:</strong> Forces equal currents on both dipole halves</li>
+          <li><strong>4:1 balun:</strong> Matches 200-300 ohm antennas to 50-75 ohm cable</li>
+          <li><strong>Unun (1:4 or 1:9):</strong> Matches low-impedance verticals to 50 ohms</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Common Antenna Designs</h2>
+
+        <h3>The Simple Dipole</h3>
+        <p>A horizontal half-wave dipole is the easiest effective antenna to build:</p>
+        <ol>
+          <li>Calculate length: L = 468/f (feet) or 142.5/f (meters)</li>
+          <li>Cut wire to length plus a few percent for trimming</li>
+          <li>Feed at center with coax (add 1:1 balun for best results)</li>
+          <li>Support ends with rope or insulators</li>
+          <li>Trim to resonance using SWR meter</li>
+        </ol>
+
+        <h3>The Inverted-V Dipole</h3>
+        <p>An inverted-V uses less space and requires only one high support:</p>
+        <ul>
+          <li>Feed point at apex, supported by mast</li>
+          <li>Elements slope down at 45° angle</li>
+          <li>Makes antenna about 5% shorter than horizontal dipole</li>
+          <li>More omnidirectional pattern than flat dipole</li>
+          <li>Impedance drops to about 50 ohms (good 50-ohm match)</li>
+        </ul>
+
+        <h3>Ground Plane Vertical</h3>
+        <p>A quarter-wave vertical with four radials:</p>
+        <ol>
+          <li>Calculate vertical length: L = 234/f (feet)</li>
+          <li>Radials: same length, at 90° from vertical, angled down 45°</li>
+          <li>Feed vertical element center conductor, radials to shield</li>
+          <li>Mounting: elevated on mast or at ground level with buried radials</li>
+        </ol>
+
+        <h3>The J-Pole</h3>
+        <p>A half-wave end-fed vertical with quarter-wave matching stub:</p>
+        <ul>
+          <li>Total length: 3/4 wavelength</li>
+          <li>Radiator: λ/2 upper section</li>
+          <li>Matching stub: λ/4 folded section at bottom</li>
+          <li>No radials needed</li>
+          <li>Popular for VHF/UHF (2m, 70cm)</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Tuning and Adjustment</h2>
+
+        <h3>Why Antennas Need Tuning</h3>
+        <p>Calculated lengths are starting points. Real antennas are affected by:</p>
+        <ul>
+          <li>Proximity to ground, buildings, and other objects</li>
+          <li>Wire type and diameter</li>
+          <li>Insulation on wire</li>
+          <li>Feedline interaction</li>
+          <li>Mounting hardware</li>
+        </ul>
+
+        <h3>Tuning Process</h3>
+        <ol>
+          <li>Cut antenna 2-5% longer than calculated</li>
+          <li>Install antenna in final position</li>
+          <li>Measure SWR at design frequency</li>
+          <li>If SWR minimum is below target frequency, antenna is too long—trim both ends equally</li>
+          <li>If SWR minimum is above target frequency, antenna is too short—add length or start over</li>
+          <li>Repeat until SWR is acceptable (usually &lt;1.5:1)</li>
+        </ol>
+
+        <h3>Tuning Tips</h3>
+        <ul>
+          <li>Trim small amounts (1-2 cm) at a time</li>
+          <li>Always trim both sides of a dipole equally</li>
+          <li>Use an antenna analyzer for faster, more accurate tuning</li>
+          <li>Minimum SWR point indicates resonant frequency</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Multi-Band Considerations</h2>
+
+        <h3>Harmonic Operation</h3>
+        <p>A half-wave dipole can work on odd multiples of its fundamental frequency:</p>
+        <ul>
+          <li>40m dipole (7 MHz) also works on 15m (21 MHz = 3× frequency)</li>
+          <li>80m dipole (3.5 MHz) also works on 30m (10.1 MHz ≈ 3×) and 17m (18 MHz ≈ 5×)</li>
+        </ul>
+        <p>Impedance and radiation pattern change at harmonics, and a tuner may be needed.</p>
+
+        <h3>Trap Dipoles</h3>
+        <p>LC traps create multiple resonant lengths in one antenna:</p>
+        <ul>
+          <li>Traps "block" higher frequencies, making antenna appear shorter</li>
+          <li>Common combinations: 40/20m, 80/40m, 20/15/10m</li>
+          <li>Trade-off: narrower bandwidth than single-band dipoles</li>
+        </ul>
+
+        <h3>Fan Dipoles</h3>
+        <p>Multiple dipoles connected at a common feed point:</p>
+        <ul>
+          <li>Each element cut for a different band</li>
+          <li>Elements interact, so some adjustment is needed</li>
+          <li>Wider bandwidth than trap dipoles</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Quick Reference Formulas</h2>
+
+        <div class="formula-box">
+          <div class="formula">Quarter-wave: L = 234/f (feet) or 71.25/f (meters)</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">Half-wave: L = 468/f (feet) or 142.5/f (meters)</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">Full-wave: L = 936/f (feet) or 285/f (meters)</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">5/8-wave: L = 585/f (feet) or 178/f (meters)</div>
+        </div>
+
+        <p>All formulas use f in MHz and include typical velocity factor correction (0.95).</p>
+
+        <p>Use our <a href="/">antenna calculator</a> to quickly calculate antenna lengths for any frequency and antenna type.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Amateur Radio Band Plan Reference</h2>
+        <p>The following table provides a comprehensive reference for all major amateur (ham) radio bands recognized by the ITU, including frequency allocations, corresponding wavelengths, and typical quarter-wave antenna lengths. These values are essential for antenna planning and are based on standard VF = 0.95 correction.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Band Name</th><th>Frequency Range</th><th>Wavelength</th><th>Typical λ/4 Antenna Length</th><th>License Class (US)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2200 m</td><td>135.7 - 137.8 kHz</td><td>2179 - 2212 m</td><td>~518 m (1700 ft)</td><td>General+</td></tr>
+              <tr><td>630 m</td><td>472 - 479 kHz</td><td>626 - 635 m</td><td>~149 m (490 ft)</td><td>General+</td></tr>
+              <tr><td>160 m</td><td>1.800 - 2.000 MHz</td><td>150 - 167 m</td><td>~37 m (121 ft)</td><td>General+</td></tr>
+              <tr><td>80 m</td><td>3.500 - 4.000 MHz</td><td>75 - 86 m</td><td>~19 m (62 ft)</td><td>General+</td></tr>
+              <tr><td>60 m</td><td>5.332 - 5.405 MHz</td><td>55 - 56 m</td><td>~13 m (44 ft)</td><td>General+</td></tr>
+              <tr><td>40 m</td><td>7.000 - 7.300 MHz</td><td>41 - 43 m</td><td>~10 m (33 ft)</td><td>General+</td></tr>
+              <tr><td>30 m</td><td>10.100 - 10.150 MHz</td><td>29.6 m</td><td>~7.0 m (23 ft)</td><td>General+</td></tr>
+              <tr><td>20 m</td><td>14.000 - 14.350 MHz</td><td>20.9 - 21.4 m</td><td>~5.0 m (16.5 ft)</td><td>General+</td></tr>
+              <tr><td>17 m</td><td>18.068 - 18.168 MHz</td><td>16.5 - 16.6 m</td><td>~3.9 m (13 ft)</td><td>General+</td></tr>
+              <tr><td>15 m</td><td>21.000 - 21.450 MHz</td><td>14.0 - 14.3 m</td><td>~3.4 m (11 ft)</td><td>Technician+</td></tr>
+              <tr><td>12 m</td><td>24.890 - 24.990 MHz</td><td>12.0 m</td><td>~2.9 m (9.4 ft)</td><td>General+</td></tr>
+              <tr><td>10 m</td><td>28.000 - 29.700 MHz</td><td>10.1 - 10.7 m</td><td>~2.5 m (8.2 ft)</td><td>Technician+</td></tr>
+              <tr><td>6 m</td><td>50.0 - 54.0 MHz</td><td>5.6 - 6.0 m</td><td>~1.4 m (4.5 ft)</td><td>Technician+</td></tr>
+              <tr><td>2 m</td><td>144.0 - 148.0 MHz</td><td>2.03 - 2.08 m</td><td>~49 cm (19 in)</td><td>Technician+</td></tr>
+              <tr><td>1.25 m</td><td>222.0 - 225.0 MHz</td><td>1.33 - 1.35 m</td><td>~32 cm (12.5 in)</td><td>Technician+</td></tr>
+              <tr><td>70 cm</td><td>420.0 - 450.0 MHz</td><td>67 - 71 cm</td><td>~16 cm (6.4 in)</td><td>Technician+</td></tr>
+              <tr><td>33 cm</td><td>902 - 928 MHz</td><td>32 - 33 cm</td><td>~8 cm (3.1 in)</td><td>Technician+</td></tr>
+              <tr><td>23 cm</td><td>1240 - 1300 MHz</td><td>23 - 24 cm</td><td>~5.7 cm (2.3 in)</td><td>Technician+</td></tr>
+              <tr><td>13 cm</td><td>2300 - 2450 MHz</td><td>12.2 - 13.0 cm</td><td>~3.0 cm (1.2 in)</td><td>Technician+</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The HF bands (160 m through 10 m) are best suited for long-distance (DX) communication, while VHF and UHF bands (6 m and above) are primarily used for local and regional contacts, repeater operation, and satellite communication. Antenna size requirements decrease dramatically at higher frequencies, making VHF/UHF antennas much more practical for portable and mobile operation.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Velocity Factor Reference for Transmission Lines</h2>
+        <p>When designing antennas with specific feedline types, or when using coaxial cable as a matching section or phasing line, the velocity factor of the transmission line becomes critical. The following table provides detailed velocity factors for commonly used cables and transmission lines.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Cable / Line Type</th><th>Impedance (ohms)</th><th>Velocity Factor</th><th>Dielectric Material</th><th>Typical Use</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>RG-58/U</td><td>50</td><td>0.66</td><td>Solid polyethylene</td><td>General purpose, short runs</td></tr>
+              <tr><td>RG-58 Foam</td><td>50</td><td>0.78</td><td>Foam polyethylene</td><td>General purpose, lower loss</td></tr>
+              <tr><td>RG-8/U</td><td>50</td><td>0.66</td><td>Solid polyethylene</td><td>HF base station feedlines</td></tr>
+              <tr><td>RG-8X</td><td>50</td><td>0.78</td><td>Foam polyethylene</td><td>Lightweight 50-ohm runs</td></tr>
+              <tr><td>RG-213/U</td><td>50</td><td>0.66</td><td>Solid polyethylene</td><td>High-power HF feedlines</td></tr>
+              <tr><td>RG-6/U</td><td>75</td><td>0.82</td><td>Foam polyethylene</td><td>Cable TV, satellite</td></tr>
+              <tr><td>RG-11/U</td><td>75</td><td>0.66</td><td>Solid polyethylene</td><td>Long CATV runs</td></tr>
+              <tr><td>RG-59/U</td><td>75</td><td>0.66</td><td>Solid polyethylene</td><td>Video, short runs</td></tr>
+              <tr><td>RG-174/U</td><td>50</td><td>0.66</td><td>Solid polyethylene</td><td>Test leads, miniature coax</td></tr>
+              <tr><td>LMR-400</td><td>50</td><td>0.85</td><td>Foam polyethylene</td><td>Low-loss base station feeds</td></tr>
+              <tr><td>LMR-240</td><td>50</td><td>0.84</td><td>Foam polyethylene</td><td>Medium-length runs</td></tr>
+              <tr><td>Hardline (7/8")</td><td>50</td><td>0.88</td><td>Air/foam</td><td>Commercial broadcast</td></tr>
+              <tr><td>300-ohm Twin Lead</td><td>300</td><td>0.82</td><td>Polyethylene ribbon</td><td>FM/TV antennas, J-poles</td></tr>
+              <tr><td>450-ohm Ladder Line</td><td>450</td><td>0.91</td><td>Air (spaced wire)</td><td>Multi-band HF with tuner</td></tr>
+              <tr><td>600-ohm Open Wire</td><td>600</td><td>0.95</td><td>Air</td><td>Lowest loss balanced line</td></tr>
+              <tr><td>Heliax 1/2"</td><td>50</td><td>0.88</td><td>Air dielectric</td><td>Commercial, repeater sites</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Velocity factor directly affects the electrical length of a cable. For example, a quarter-wave matching section at 146 MHz in RG-58 (VF = 0.66) would be: L = (75 / 146) x 0.66 = 0.339 m = 33.9 cm. The same section in LMR-400 (VF = 0.85) would be 43.6 cm. This difference matters when building phasing harnesses, coaxial matching stubs, or quarter-wave transformers.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Common Wireless Standards: Frequencies and Antenna Sizes</h2>
+        <p>Modern wireless technologies operate across a wide range of frequencies. The following table shows popular wireless standards, their operating frequencies, and the resulting quarter-wave antenna dimensions. This reference is invaluable for engineers designing embedded wireless systems, IoT devices, and wireless infrastructure.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Wireless Standard</th><th>Frequency Band</th><th>Full Wavelength</th><th>λ/4 Antenna Length</th><th>Typical Antenna Type</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>LoRa (EU)</td><td>868 MHz</td><td>34.6 cm</td><td>8.6 cm (3.4 in)</td><td>Whip, helical, PCB</td></tr>
+              <tr><td>LoRa (US)</td><td>915 MHz</td><td>32.8 cm</td><td>8.2 cm (3.2 in)</td><td>Whip, helical, PCB</td></tr>
+              <tr><td>Zigbee / Thread</td><td>2.4 GHz</td><td>12.5 cm</td><td>3.1 cm (1.2 in)</td><td>Chip, PCB trace</td></tr>
+              <tr><td>Bluetooth Classic</td><td>2.4 GHz</td><td>12.5 cm</td><td>3.1 cm (1.2 in)</td><td>Chip, PCB trace</td></tr>
+              <tr><td>Bluetooth Low Energy (BLE)</td><td>2.4 GHz</td><td>12.5 cm</td><td>3.1 cm (1.2 in)</td><td>Chip, ceramic</td></tr>
+              <tr><td>WiFi 4/5/6 (2.4 GHz)</td><td>2.400 - 2.484 GHz</td><td>12.1 - 12.5 cm</td><td>3.0 cm (1.2 in)</td><td>Dipole, PCB, PIFA</td></tr>
+              <tr><td>WiFi 5/6 (5 GHz)</td><td>5.150 - 5.850 GHz</td><td>5.1 - 5.8 cm</td><td>1.3 cm (0.5 in)</td><td>Patch, PIFA, PCB</td></tr>
+              <tr><td>WiFi 6E / WiFi 7 (6 GHz)</td><td>5.925 - 7.125 GHz</td><td>4.2 - 5.1 cm</td><td>1.1 cm (0.4 in)</td><td>Patch, PIFA</td></tr>
+              <tr><td>4G LTE Band 5</td><td>850 MHz</td><td>35.3 cm</td><td>8.8 cm (3.5 in)</td><td>PIFA, monopole</td></tr>
+              <tr><td>4G LTE Band 4</td><td>1700/2100 MHz</td><td>14.3 - 17.6 cm</td><td>3.6 - 4.4 cm</td><td>PIFA, monopole</td></tr>
+              <tr><td>5G Sub-6 (n77)</td><td>3.3 - 4.2 GHz</td><td>7.1 - 9.1 cm</td><td>1.8 - 2.3 cm</td><td>Patch array, PIFA</td></tr>
+              <tr><td>5G Sub-6 (n78)</td><td>3.3 - 3.8 GHz</td><td>7.9 - 9.1 cm</td><td>2.0 - 2.3 cm</td><td>Patch array, PIFA</td></tr>
+              <tr><td>5G mmWave (n257)</td><td>26.5 - 29.5 GHz</td><td>10.2 - 11.3 mm</td><td>2.5 - 2.8 mm</td><td>Phased array, on-chip</td></tr>
+              <tr><td>5G mmWave (n260)</td><td>37 - 40 GHz</td><td>7.5 - 8.1 mm</td><td>1.9 - 2.0 mm</td><td>Phased array, on-chip</td></tr>
+              <tr><td>NFC</td><td>13.56 MHz</td><td>22.1 m</td><td>5.3 m (17.4 ft)</td><td>Loop coil (not resonant)</td></tr>
+              <tr><td>RFID (UHF)</td><td>860 - 960 MHz</td><td>31.2 - 34.9 cm</td><td>7.8 - 8.7 cm</td><td>Dipole, patch</td></tr>
+              <tr><td>GPS L1</td><td>1575.42 MHz</td><td>19.0 cm</td><td>4.8 cm (1.9 in)</td><td>Patch (right-hand circular)</td></tr>
+              <tr><td>GPS L2</td><td>1227.60 MHz</td><td>24.4 cm</td><td>6.1 cm (2.4 in)</td><td>Patch (right-hand circular)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Notice the dramatic range in antenna sizes: NFC operates at 13.56 MHz with a theoretical quarter-wave length over 5 meters (so it uses electrically small loop antennas instead), while 5G mmWave antennas at 39 GHz are under 2 mm and can be fabricated directly on chip packages. This illustrates why antenna design is tightly coupled to operating frequency, and why different wireless standards require fundamentally different antenna architectures.</p>
+
+        <p>For IoT applications, sub-GHz frequencies like LoRa at 868/915 MHz offer the best balance between antenna size (manageable at about 8 cm) and signal propagation range (several kilometers in open terrain). WiFi and Bluetooth at 2.4 GHz enable very compact antennas (about 3 cm) suitable for smartphones and wearables, but with shorter range.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Summary</h2>
+        <p>Key points for antenna wavelength calculations:</p>
+
+        <ul>
+          <li><strong>Basic formula:</strong> λ = 300/f(MHz) meters</li>
+          <li><strong>Velocity factor (0.95)</strong> accounts for real-world conductor effects</li>
+          <li><strong>Quarter-wave:</strong> 234/f feet—needs ground plane</li>
+          <li><strong>Half-wave dipole:</strong> 468/f feet—most versatile design</li>
+          <li><strong>Calculated lengths are starting points</strong>—always tune to final frequency</li>
+          <li><strong>Higher frequencies = smaller antennas</strong> (inverse relationship)</li>
+          <li><strong>Wire diameter affects velocity factor</strong>—thicker elements need shorter lengths</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">How do I calculate a quarter-wave antenna length?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Use L = 234/f (feet) or L = 71.25/f (meters), where f is the frequency in MHz. This includes a typical velocity factor correction. For 146 MHz, L = 234/146 = 1.6 feet (19 inches).</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What is velocity factor and why does it matter?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Velocity factor accounts for the fact that radio waves travel slightly slower along a wire than in free space. Typical values are 0.95-0.98 for wire antennas. This makes physical antenna length about 5% shorter than the theoretical free-space wavelength calculation.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Why is my calculated antenna length different from the actual resonant length?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Formulas provide starting points. Actual resonant length depends on wire diameter, nearby objects, height above ground, and mounting method. Always cut longer than calculated and trim to resonance using an SWR meter or antenna analyzer.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Does a quarter-wave antenna need a ground plane?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Yes. A quarter-wave vertical antenna requires a ground plane (radials, metal surface, or vehicle body) to complete the antenna system. Without a proper ground plane, efficiency drops significantly. Use a half-wave design if no ground plane is available.</p></div>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </div></main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span>Wavelength Calculator</span></a><p>Free physics calculator for wavelength, frequency, energy, and wave conversions.</p></div>
+      <div class="footer-nav"><h4>Links</h4><ul><li><a href="/">Calculator</a></li><li><a href="/blog/">Articles</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div class="footer-nav"><h4>Resources</h4><ul><li><a href="/blog/wavelength-formula-explained/">Wavelength Formula</a></li><li><a href="/blog/de-broglie-wavelength-equation/">De Broglie Equation</a></li><li><a href="/blog/electromagnetic-spectrum-wavelengths/">EM Spectrum</a></li></ul></div>
+      <div class="footer-nav"><h4>Legal</h4><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025-2026 Wavelength Calculator. All rights reserved.</p></div>
+  </div></footer>
+  <script src="/assets/js/calculator.js"></script>
+</body>
+</html>

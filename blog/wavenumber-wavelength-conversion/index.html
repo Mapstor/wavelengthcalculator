@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wavenumber to Wavelength Conversion: Spectroscopy Guide | Wavelength Calculator</title>
+  <meta name="description" content="Convert between wavenumber (cm⁻¹) and wavelength for spectroscopy. Understand spectroscopic wavenumber, angular wavenumber, and their applications in IR and Raman spectroscopy.">
+  <link rel="canonical" href="https://wavelengthcalculator.org/blog/wavenumber-wavelength-conversion/">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="/assets/images/favicon/favicon-192x192.png">
+  <meta property="og:image" content="https://wavelengthcalculator.org/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Wavenumber to Wavelength Conversion: Spectroscopy Guide",
+    "description": "Convert between wavenumber and wavelength for spectroscopy. Learn about spectroscopic wavenumber in cm⁻¹ and its applications.",
+    "author": {"@type": "Organization", "name": "Wavelength Calculator"},
+    "publisher": {"@type": "Organization", "name": "Wavelength Calculator"},
+    "datePublished": "2026-01-27",
+    "dateModified": "2026-01-27"
+  }
+  </script>
+</head>
+<body>
+  <header class="header"><div class="container"><div class="header-inner">
+    <a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span>Wavelength Calculator</span></a>
+    <nav class="nav-desktop"><a href="/">Calculator</a><a href="/blog/" class="active">Articles</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+  </div></div></header>
+
+  <main><div class="container content-narrow">
+    <article>
+      <h1>Wavenumber to Wavelength Conversion: Spectroscopy Guide</h1>
+      <p class="intro-text">Wavenumber is a fundamental quantity in spectroscopy, expressing the spatial frequency of waves as the number of wavelengths per unit length. This guide explains how to convert between wavenumber and wavelength, covers the difference between spectroscopic and angular wavenumber, and demonstrates applications in IR and Raman spectroscopy.</p>
+
+      <section class="content-section">
+        <h2>What Is Wavenumber?</h2>
+        <p>Wavenumber represents how many wavelengths fit into a unit length. It's the reciprocal (inverse) of wavelength and is particularly useful in spectroscopy because it's directly proportional to energy.</p>
+
+        <p>There are two common definitions:</p>
+
+        <h3>Spectroscopic Wavenumber (ν̃)</h3>
+        <p>Used in chemistry and spectroscopy, measured in reciprocal centimeters (cm⁻¹):</p>
+
+        <div class="formula-box">
+          <div class="formula">ν̃ = 1 / λ</div>
+          <div class="formula-description">Spectroscopic wavenumber (cm⁻¹) when λ is in cm</div>
+        </div>
+
+        <p>Or equivalently:</p>
+        <div class="formula-box">
+          <div class="formula">ν̃ (cm⁻¹) = 10,000,000 / λ (nm)</div>
+          <div class="formula-description">Converting from nanometers to cm⁻¹</div>
+        </div>
+
+        <h3>Angular Wavenumber (k)</h3>
+        <p>Used in physics, measured in radians per meter (rad/m):</p>
+
+        <div class="formula-box">
+          <div class="formula">k = 2π / λ</div>
+          <div class="formula-description">Angular wavenumber, where λ is in meters</div>
+        </div>
+
+        <p>The angular wavenumber relates to frequency by k = ω/v, where ω is angular frequency and v is wave velocity.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Why Spectroscopists Use Wavenumber</h2>
+        <p>Wavenumber (in cm⁻¹) is preferred over wavelength in spectroscopy for several important reasons:</p>
+
+        <h3>1. Direct Proportionality to Energy</h3>
+        <p>Photon energy is related to wavenumber by:</p>
+        <div class="formula-box">
+          <div class="formula">E = hcν̃</div>
+          <div class="formula-description">Energy = Planck's constant × speed of light × wavenumber</div>
+        </div>
+        <p>Since h and c are constants, energy is directly proportional to wavenumber. This makes it easy to compare energy differences between spectral transitions.</p>
+
+        <h3>2. Additive Energy Differences</h3>
+        <p>When combining transitions or calculating energy differences, wavenumbers add directly:</p>
+        <p>Δν̃ = ν̃₁ - ν̃₂ (energy difference in wavenumber units)</p>
+        <p>Wavelengths don't add this simply because of their reciprocal relationship to energy.</p>
+
+        <h3>3. Linear Spectra</h3>
+        <p>Plotting spectra on a wavenumber scale gives equal spacing for equal energy differences, making it easier to interpret vibrational and rotational transitions.</p>
+
+        <h3>4. Historical Convention</h3>
+        <p>The cm⁻¹ unit became standard because mid-infrared wavelengths (2.5-25 μm) convert to convenient numbers (400-4000 cm⁻¹).</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Conversion Formulas</h2>
+
+        <h3>Wavelength to Wavenumber</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>From</th><th>To cm⁻¹</th><th>Formula</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Micrometers (μm)</td><td>cm⁻¹</td><td>ν̃ = 10,000 / λ</td></tr>
+              <tr><td>Nanometers (nm)</td><td>cm⁻¹</td><td>ν̃ = 10,000,000 / λ</td></tr>
+              <tr><td>Meters (m)</td><td>cm⁻¹</td><td>ν̃ = 0.01 / λ</td></tr>
+              <tr><td>Centimeters (cm)</td><td>cm⁻¹</td><td>ν̃ = 1 / λ</td></tr>
+              <tr><td>Angstroms (Å)</td><td>cm⁻¹</td><td>ν̃ = 100,000,000 / λ</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Wavenumber to Wavelength</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>From cm⁻¹</th><th>To</th><th>Formula</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>cm⁻¹</td><td>Micrometers (μm)</td><td>λ = 10,000 / ν̃</td></tr>
+              <tr><td>cm⁻¹</td><td>Nanometers (nm)</td><td>λ = 10,000,000 / ν̃</td></tr>
+              <tr><td>cm⁻¹</td><td>Meters (m)</td><td>λ = 0.01 / ν̃</td></tr>
+              <tr><td>cm⁻¹</td><td>Centimeters (cm)</td><td>λ = 1 / ν̃</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Wavenumber to Other Units</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Conversion</th><th>Formula</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>cm⁻¹ to Hz</td><td>f = ν̃ × c = ν̃ × 2.998 × 10¹⁰ Hz</td></tr>
+              <tr><td>cm⁻¹ to THz</td><td>f = ν̃ × 0.02998 THz</td></tr>
+              <tr><td>cm⁻¹ to eV</td><td>E = ν̃ × 1.2398 × 10⁻⁴ eV</td></tr>
+              <tr><td>cm⁻¹ to kJ/mol</td><td>E = ν̃ × 0.01196 kJ/mol</td></tr>
+              <tr><td>cm⁻¹ to rad/m</td><td>k = ν̃ × 200π rad/m</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Worked Examples</h2>
+
+        <h3>Example 1: IR Spectroscopy - CO₂ Stretch</h3>
+        <p><strong>Problem:</strong> The asymmetric stretch of CO₂ absorbs at 2349 cm⁻¹. What is the wavelength?</p>
+        <p><strong>Solution:</strong></p>
+        <p>λ (μm) = 10,000 / 2349 = 4.257 μm</p>
+        <p>λ (nm) = 10,000,000 / 2349 = 4257 nm</p>
+        <p><strong>Answer:</strong> 4.26 μm (mid-infrared region)</p>
+
+        <h3>Example 2: Water O-H Stretch</h3>
+        <p><strong>Problem:</strong> Water has a broad O-H stretch absorption centered around 3400 cm⁻¹. Convert to wavelength.</p>
+        <p><strong>Solution:</strong></p>
+        <p>λ (μm) = 10,000 / 3400 = 2.94 μm</p>
+        <p><strong>Answer:</strong> 2.94 μm</p>
+
+        <h3>Example 3: Visible Light</h3>
+        <p><strong>Problem:</strong> Green light has a wavelength of 532 nm. What is its wavenumber?</p>
+        <p><strong>Solution:</strong></p>
+        <p>ν̃ (cm⁻¹) = 10,000,000 / 532 = 18,797 cm⁻¹</p>
+        <p><strong>Answer:</strong> 18,797 cm⁻¹</p>
+
+        <h3>Example 4: C-H Stretching</h3>
+        <p><strong>Problem:</strong> Alkane C-H stretches appear around 2850-2960 cm⁻¹. What wavelength range is this?</p>
+        <p><strong>Solution:</strong></p>
+        <p>At 2850 cm⁻¹: λ = 10,000 / 2850 = 3.51 μm</p>
+        <p>At 2960 cm⁻¹: λ = 10,000 / 2960 = 3.38 μm</p>
+        <p><strong>Answer:</strong> 3.38-3.51 μm</p>
+
+        <h3>Example 5: Energy Calculation</h3>
+        <p><strong>Problem:</strong> Calculate the energy of a 1000 cm⁻¹ photon in eV and kJ/mol.</p>
+        <p><strong>Solution:</strong></p>
+        <p>E (eV) = 1000 × 1.2398 × 10⁻⁴ = 0.124 eV</p>
+        <p>E (kJ/mol) = 1000 × 0.01196 = 11.96 kJ/mol</p>
+        <p><strong>Answer:</strong> 0.124 eV or 12.0 kJ/mol</p>
+
+        <h3>Example 6: Raman Shift</h3>
+        <p><strong>Problem:</strong> A Raman spectrometer uses a 785 nm excitation laser. A peak appears at a Raman shift of 1580 cm⁻¹. What is the absolute wavenumber and wavelength of the scattered light?</p>
+        <p><strong>Solution:</strong></p>
+        <p>Laser wavenumber: ν̃₀ = 10,000,000 / 785 = 12,739 cm⁻¹</p>
+        <p>Scattered wavenumber (Stokes): ν̃ = 12,739 - 1580 = 11,159 cm⁻¹</p>
+        <p>Scattered wavelength: λ = 10,000,000 / 11,159 = 896 nm</p>
+        <p><strong>Answer:</strong> 11,159 cm⁻¹ (896 nm)</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Spectroscopic Regions and Wavenumbers</h2>
+        <p>Different spectroscopic techniques operate in characteristic wavenumber ranges:</p>
+
+        <h3>Infrared Spectroscopy Regions</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Region</th><th>Wavenumber Range</th><th>Wavelength Range</th><th>Information</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Near-IR (NIR)</td><td>4000-12500 cm⁻¹</td><td>0.8-2.5 μm</td><td>Overtones, combinations</td></tr>
+              <tr><td>Mid-IR (MIR)</td><td>400-4000 cm⁻¹</td><td>2.5-25 μm</td><td>Fundamental vibrations</td></tr>
+              <tr><td>Far-IR (FIR)</td><td>10-400 cm⁻¹</td><td>25-1000 μm</td><td>Lattice modes, rotations</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Common Functional Group Absorptions</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Functional Group</th><th>Wavenumber (cm⁻¹)</th><th>Wavelength (μm)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>O-H stretch (alcohol)</td><td>3200-3600</td><td>2.78-3.13</td></tr>
+              <tr><td>O-H stretch (carboxylic)</td><td>2500-3300</td><td>3.03-4.00</td></tr>
+              <tr><td>N-H stretch</td><td>3300-3500</td><td>2.86-3.03</td></tr>
+              <tr><td>C-H stretch (alkane)</td><td>2850-2960</td><td>3.38-3.51</td></tr>
+              <tr><td>C-H stretch (alkene)</td><td>3010-3100</td><td>3.23-3.32</td></tr>
+              <tr><td>C-H stretch (aromatic)</td><td>3000-3100</td><td>3.23-3.33</td></tr>
+              <tr><td>C≡C stretch (alkyne)</td><td>2100-2260</td><td>4.42-4.76</td></tr>
+              <tr><td>C≡N stretch</td><td>2210-2260</td><td>4.42-4.52</td></tr>
+              <tr><td>C=O stretch (ketone)</td><td>1705-1725</td><td>5.80-5.87</td></tr>
+              <tr><td>C=O stretch (aldehyde)</td><td>1720-1740</td><td>5.75-5.81</td></tr>
+              <tr><td>C=O stretch (ester)</td><td>1735-1750</td><td>5.71-5.76</td></tr>
+              <tr><td>C=O stretch (amide)</td><td>1640-1690</td><td>5.92-6.10</td></tr>
+              <tr><td>C=C stretch (alkene)</td><td>1620-1680</td><td>5.95-6.17</td></tr>
+              <tr><td>C=C stretch (aromatic)</td><td>1450-1600</td><td>6.25-6.90</td></tr>
+              <tr><td>C-O stretch</td><td>1000-1300</td><td>7.69-10.0</td></tr>
+              <tr><td>C-N stretch</td><td>1000-1250</td><td>8.00-10.0</td></tr>
+              <tr><td>C-Cl stretch</td><td>600-800</td><td>12.5-16.7</td></tr>
+              <tr><td>C-Br stretch</td><td>500-600</td><td>16.7-20.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Raman Spectroscopy and Wavenumber</h2>
+        <p>In Raman spectroscopy, the wavenumber is expressed as a "shift" (Δν̃) from the excitation laser frequency, not as an absolute wavenumber.</p>
+
+        <h3>Raman Shift Calculation</h3>
+        <div class="formula-box">
+          <div class="formula">Δν̃ = ν̃_laser - ν̃_scattered = (1/λ_laser - 1/λ_scattered)</div>
+          <div class="formula-description">Raman shift in cm⁻¹</div>
+        </div>
+
+        <p>For Stokes scattering (most common), the scattered light has lower energy (longer wavelength) than the excitation, giving a positive Raman shift.</p>
+
+        <h3>Common Excitation Lasers</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Laser</th><th>Wavelength</th><th>Wavenumber</th><th>Application</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Argon ion</td><td>514.5 nm</td><td>19,436 cm⁻¹</td><td>General Raman</td></tr>
+              <tr><td>He-Ne</td><td>632.8 nm</td><td>15,803 cm⁻¹</td><td>General Raman</td></tr>
+              <tr><td>Diode</td><td>785 nm</td><td>12,739 cm⁻¹</td><td>Reduced fluorescence</td></tr>
+              <tr><td>Nd:YAG</td><td>1064 nm</td><td>9,398 cm⁻¹</td><td>FT-Raman (NIR)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Important Raman Bands</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Material/Bond</th><th>Raman Shift (cm⁻¹)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Diamond (sp³ carbon)</td><td>1332</td></tr>
+              <tr><td>Graphite (sp² carbon)</td><td>1580 (G band)</td></tr>
+              <tr><td>Carbon nanotubes (disorder)</td><td>1350 (D band)</td></tr>
+              <tr><td>Water</td><td>3450 (broad)</td></tr>
+              <tr><td>Sulfate ion</td><td>980</td></tr>
+              <tr><td>Calcite (carbonate)</td><td>1086</td></tr>
+              <tr><td>Si-O stretching</td><td>450-500</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Angular Wavenumber in Physics</h2>
+        <p>Physicists often use angular wavenumber (k), also called the wave vector magnitude:</p>
+
+        <div class="formula-box">
+          <div class="formula">k = 2π/λ = 2πν̃</div>
+          <div class="formula-description">Angular wavenumber in rad/m</div>
+        </div>
+
+        <h3>Applications of Angular Wavenumber</h3>
+        <ul>
+          <li><strong>Wave mechanics:</strong> The Schrödinger equation uses k in the form ψ = Ae^(ikx)</li>
+          <li><strong>Dispersion relations:</strong> ω = ω(k) describes how frequency depends on wavenumber</li>
+          <li><strong>Solid-state physics:</strong> Electronic band structure plots use k-space</li>
+          <li><strong>Optics:</strong> Phase matching conditions in nonlinear optics</li>
+        </ul>
+
+        <h3>Converting Between Wavenumber Types</h3>
+        <div class="formula-box">
+          <div class="formula">k (rad/m) = 2π × 100 × ν̃ (cm⁻¹) = 628.3 × ν̃ (cm⁻¹)</div>
+        </div>
+
+        <p><strong>Example:</strong> 1000 cm⁻¹ spectroscopic wavenumber equals:</p>
+        <p>k = 628.3 × 1000 = 628,300 rad/m ≈ 6.28 × 10⁵ rad/m</p>
+      </section>
+
+      <section class="content-section">
+        <h2>The Fingerprint Region</h2>
+        <p>The spectroscopic region from 400-1500 cm⁻¹ (6.7-25 μm) is called the "fingerprint region" because:</p>
+
+        <ul>
+          <li>Complex, overlapping absorption patterns unique to each molecule</li>
+          <li>Contains C-C, C-O, C-N stretching and bending modes</li>
+          <li>Difficult to interpret individual peaks</li>
+          <li>Excellent for identification by comparison to reference spectra</li>
+        </ul>
+
+        <p>The region above 1500 cm⁻¹ (the "functional group region") contains more easily assignable peaks from specific chemical bonds.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Practical Applications</h2>
+
+        <h3>FTIR Spectroscopy</h3>
+        <p>Fourier Transform Infrared spectrometers typically display spectra in wavenumber (cm⁻¹):</p>
+        <ul>
+          <li>Standard range: 400-4000 cm⁻¹</li>
+          <li>Resolution typically 2-8 cm⁻¹</li>
+          <li>Absorbance or transmittance vs. wavenumber</li>
+        </ul>
+
+        <h3>UV-Vis Spectroscopy</h3>
+        <p>While UV-Vis typically uses wavelength (nm), some applications use wavenumber:</p>
+        <ul>
+          <li>Visible range: 14,300-25,000 cm⁻¹ (700-400 nm)</li>
+          <li>UV range: 25,000-50,000 cm⁻¹ (400-200 nm)</li>
+        </ul>
+
+        <h3>Astronomy</h3>
+        <p>Infrared astronomy often uses wavenumber:</p>
+        <ul>
+          <li>Molecular clouds emit/absorb at specific wavenumbers</li>
+          <li>CO rotational transitions at 2143 cm⁻¹ (4.67 μm)</li>
+          <li>H₂O lines throughout the IR spectrum</li>
+        </ul>
+
+        <h3>Quality Control and Calibration</h3>
+        <p>Accurate wavenumber measurements require proper instrument calibration. FTIR instruments are typically calibrated using polystyrene films, which have well-characterized absorption bands at 3060.0, 2849.5, 1601.2, 1028.3, and 906.7 cm⁻¹. These reference peaks allow spectroscopists to verify that their instrument is reporting accurate wavenumber values across the measurement range. Regular calibration ensures that spectral data can be reliably compared between different instruments and laboratories, which is essential for quality control applications and research reproducibility.</p>
+
+        <h3>Atmospheric Interference</h3>
+        <p>When performing IR spectroscopy, atmospheric water vapor and carbon dioxide create significant absorption bands that can interfere with sample measurements. Water vapor absorbs strongly around 1595 cm⁻¹ and in the 3500-3900 cm⁻¹ region, while CO₂ shows characteristic doublet absorptions near 2350 cm⁻¹ and 667 cm⁻¹. Spectroscopists must either purge their instruments with dry nitrogen, subtract background spectra, or account for these atmospheric contributions when interpreting data.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Quick Reference Conversions</h2>
+
+        <div class="formula-box">
+          <div class="formula">ν̃ (cm⁻¹) = 10,000 / λ (μm)</div>
+          <div class="formula-description">Most common conversion in IR spectroscopy</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">λ (μm) = 10,000 / ν̃ (cm⁻¹)</div>
+          <div class="formula-description">Wavenumber to wavelength</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">E (eV) = ν̃ (cm⁻¹) × 1.24 × 10⁻⁴</div>
+          <div class="formula-description">Wavenumber to energy</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula">f (THz) = ν̃ (cm⁻¹) × 0.02998</div>
+          <div class="formula-description">Wavenumber to frequency</div>
+        </div>
+
+        <p>Use our <a href="/">wavenumber calculator</a> to quickly convert between wavenumber, wavelength, frequency, and energy in any units.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Common Unit Relationships</h2>
+        <p>Here are some useful reference points for quick mental conversions:</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Wavenumber</th><th>Wavelength</th><th>Frequency</th><th>Energy</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>100 cm⁻¹</td><td>100 μm</td><td>3 THz</td><td>12.4 meV</td></tr>
+              <tr><td>1,000 cm⁻¹</td><td>10 μm</td><td>30 THz</td><td>124 meV</td></tr>
+              <tr><td>4,000 cm⁻¹</td><td>2.5 μm</td><td>120 THz</td><td>496 meV</td></tr>
+              <tr><td>10,000 cm⁻¹</td><td>1 μm</td><td>300 THz</td><td>1.24 eV</td></tr>
+              <tr><td>20,000 cm⁻¹</td><td>500 nm</td><td>600 THz</td><td>2.48 eV</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2>Comprehensive IR Absorption Bands by Functional Group</h2>
+        <p>Infrared spectroscopy relies on the absorption of specific wavelengths by molecular bonds. The following expanded reference table organizes common functional groups by their characteristic absorption wavenumbers, bond type, absorption intensity, and the corresponding wavelength range. This is an essential reference for organic chemistry and analytical laboratories.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Functional Group</th><th>Vibration Mode</th><th>Wavenumber (cm⁻¹)</th><th>Wavelength (um)</th><th>Intensity</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>O-H (free alcohol)</td><td>Stretch</td><td>3580-3650</td><td>2.74-2.79</td><td>Strong, sharp</td><td>Disappears with H-bonding</td></tr>
+              <tr><td>O-H (H-bonded alcohol)</td><td>Stretch</td><td>3200-3550</td><td>2.82-3.13</td><td>Strong, broad</td><td>Very broad peak</td></tr>
+              <tr><td>O-H (carboxylic acid)</td><td>Stretch</td><td>2500-3300</td><td>3.03-4.00</td><td>Strong, very broad</td><td>Often overlaps C-H region</td></tr>
+              <tr><td>N-H (primary amine)</td><td>Stretch</td><td>3300-3500</td><td>2.86-3.03</td><td>Medium, two bands</td><td>Doublet pattern</td></tr>
+              <tr><td>N-H (secondary amine)</td><td>Stretch</td><td>3300-3500</td><td>2.86-3.03</td><td>Medium, one band</td><td>Single peak</td></tr>
+              <tr><td>N-H (amide)</td><td>Stretch</td><td>3100-3500</td><td>2.86-3.23</td><td>Medium</td><td>Broad, often two bands</td></tr>
+              <tr><td>C-H (sp3 alkane)</td><td>Stretch</td><td>2850-2960</td><td>3.38-3.51</td><td>Strong</td><td>Multiple peaks (CH3, CH2)</td></tr>
+              <tr><td>C-H (sp2 alkene)</td><td>Stretch</td><td>3010-3100</td><td>3.23-3.32</td><td>Medium</td><td>Just above 3000 cm⁻¹</td></tr>
+              <tr><td>C-H (sp2 aromatic)</td><td>Stretch</td><td>3000-3100</td><td>3.23-3.33</td><td>Medium</td><td>Just above 3000 cm⁻¹</td></tr>
+              <tr><td>C-H (sp alkyne)</td><td>Stretch</td><td>3260-3330</td><td>3.00-3.07</td><td>Strong, sharp</td><td>Terminal alkyne only</td></tr>
+              <tr><td>C-H (aldehyde)</td><td>Stretch</td><td>2700-2850</td><td>3.51-3.70</td><td>Medium, two bands</td><td>Fermi resonance doublet</td></tr>
+              <tr><td>C=O (ketone)</td><td>Stretch</td><td>1705-1725</td><td>5.80-5.87</td><td>Strong</td><td>Characteristic strong band</td></tr>
+              <tr><td>C=O (aldehyde)</td><td>Stretch</td><td>1720-1740</td><td>5.75-5.81</td><td>Strong</td><td>Higher than ketone</td></tr>
+              <tr><td>C=O (carboxylic acid)</td><td>Stretch</td><td>1700-1725</td><td>5.80-5.88</td><td>Strong</td><td>Broad due to H-bonding</td></tr>
+              <tr><td>C=O (ester)</td><td>Stretch</td><td>1735-1750</td><td>5.71-5.76</td><td>Strong</td><td>Higher than acid/ketone</td></tr>
+              <tr><td>C=O (amide I)</td><td>Stretch</td><td>1630-1690</td><td>5.92-6.13</td><td>Strong</td><td>Lower due to resonance</td></tr>
+              <tr><td>C=O (anhydride)</td><td>Stretch</td><td>1800-1850, 1740-1790</td><td>5.41-5.56, 5.59-5.75</td><td>Strong, two bands</td><td>Characteristic doublet</td></tr>
+              <tr><td>C=C (alkene)</td><td>Stretch</td><td>1620-1680</td><td>5.95-6.17</td><td>Variable</td><td>Weak if symmetrical</td></tr>
+              <tr><td>C=C (aromatic ring)</td><td>Stretch</td><td>1450-1600</td><td>6.25-6.90</td><td>Medium, multiple</td><td>Two bands at ~1500 and ~1600</td></tr>
+              <tr><td>C≡C (alkyne)</td><td>Stretch</td><td>2100-2260</td><td>4.42-4.76</td><td>Weak to medium</td><td>Absent if internal and symmetric</td></tr>
+              <tr><td>C≡N (nitrile)</td><td>Stretch</td><td>2210-2260</td><td>4.42-4.52</td><td>Medium</td><td>Sharp, characteristic peak</td></tr>
+              <tr><td>N=O (nitro)</td><td>Stretch</td><td>1515-1560, 1340-1380</td><td>6.41-6.60, 7.25-7.46</td><td>Strong, two bands</td><td>Asymmetric and symmetric</td></tr>
+              <tr><td>C-O (alcohol, ether)</td><td>Stretch</td><td>1000-1300</td><td>7.69-10.0</td><td>Strong</td><td>Broad region, fingerprint area</td></tr>
+              <tr><td>S=O (sulfoxide)</td><td>Stretch</td><td>1030-1070</td><td>9.35-9.71</td><td>Strong</td><td>Single S=O</td></tr>
+              <tr><td>S=O (sulfone)</td><td>Stretch</td><td>1120-1160, 1290-1350</td><td>7.41-7.94, 8.62-8.93</td><td>Strong, two bands</td><td>Asymmetric and symmetric</td></tr>
+              <tr><td>C-Cl</td><td>Stretch</td><td>600-800</td><td>12.5-16.7</td><td>Strong</td><td>Fingerprint region</td></tr>
+              <tr><td>C-Br</td><td>Stretch</td><td>500-600</td><td>16.7-20.0</td><td>Strong</td><td>Low wavenumber</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>When interpreting an IR spectrum, start with the high-wavenumber region (above 1500 cm⁻¹) where functional group absorptions appear as identifiable peaks. The region below 1500 cm⁻¹ is the fingerprint region, where complex overlapping bands create a unique pattern for each molecule. The C=O stretch near 1700 cm⁻¹ is often the most prominent and diagnostically useful peak in organic compound identification.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Spectroscopy Regions: A Complete Comparison</h2>
+        <p>Different spectroscopic techniques operate in distinct regions of the electromagnetic spectrum. Understanding the boundaries, energy scales, and information content of each region is crucial for selecting the right analytical technique. The following table provides a detailed comparison of all major spectroscopy regions.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Region</th><th>Wavenumber Range</th><th>Wavelength Range</th><th>Energy Scale</th><th>Information Obtained</th><th>Common Technique</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Far-Infrared (FIR)</td><td>10-400 cm⁻¹</td><td>25-1000 um</td><td>1.2-50 meV</td><td>Lattice vibrations, metal-ligand bonds, crystal phonons, hydrogen bonding</td><td>FT-FIR, THz spectroscopy</td></tr>
+              <tr><td>Mid-Infrared (MIR)</td><td>400-4000 cm⁻¹</td><td>2.5-25 um</td><td>50-500 meV</td><td>Fundamental molecular vibrations, functional group identification</td><td>FTIR (ATR, transmission, reflectance)</td></tr>
+              <tr><td>Near-Infrared (NIR)</td><td>4000-12500 cm⁻¹</td><td>0.8-2.5 um</td><td>0.5-1.55 eV</td><td>Overtone and combination bands, water content, chemical composition</td><td>NIR spectroscopy, diffuse reflectance</td></tr>
+              <tr><td>Visible (Vis)</td><td>14,300-25,000 cm⁻¹</td><td>400-700 nm</td><td>1.77-3.1 eV</td><td>Electronic transitions (d-d, charge transfer), color, conjugation</td><td>UV-Vis spectrophotometry</td></tr>
+              <tr><td>Ultraviolet (UV)</td><td>25,000-50,000 cm⁻¹</td><td>200-400 nm</td><td>3.1-6.2 eV</td><td>Electronic transitions (pi-pi*, n-pi*), conjugation length, aromatic systems</td><td>UV-Vis spectrophotometry</td></tr>
+              <tr><td>Vacuum UV (VUV)</td><td>50,000-1,000,000 cm⁻¹</td><td>10-200 nm</td><td>6.2-124 eV</td><td>Core electronic transitions, photoionization</td><td>Synchrotron-based VUV</td></tr>
+              <tr><td>Microwave</td><td>0.03-10 cm⁻¹</td><td>1 mm-30 cm</td><td>4-1200 ueV</td><td>Molecular rotations, rotational constants, bond lengths</td><td>Microwave spectroscopy</td></tr>
+              <tr><td>Radio/NMR</td><td>~10⁻⁷ cm⁻¹</td><td>~1-10 m</td><td>~10⁻⁷ eV</td><td>Nuclear spin transitions, molecular structure, dynamics</td><td>NMR spectroscopy (¹H, ¹³C)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The mid-infrared region (400-4000 cm⁻¹) is the workhorse of molecular spectroscopy because it contains the fundamental vibrational modes of virtually all organic and inorganic molecules. Near-infrared is widely used in industrial process control because NIR radiation penetrates deeper into samples and requires minimal preparation. UV-Vis spectroscopy probes electronic transitions and is the standard method for measuring concentrations via Beer-Lambert's law.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Quick Conversion Reference Table</h2>
+        <p>The following table provides pre-calculated conversions for commonly encountered wavenumber and wavelength values across the spectroscopic range. This serves as a quick-reference for researchers and students who need to rapidly convert between units during spectral interpretation.</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr><th>Wavenumber (cm⁻¹)</th><th>Wavelength (um)</th><th>Wavelength (nm)</th><th>Frequency (THz)</th><th>Energy (eV)</th><th>Energy (kJ/mol)</th><th>Spectral Region</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>50</td><td>200</td><td>200,000</td><td>1.50</td><td>0.0062</td><td>0.598</td><td>Far-IR</td></tr>
+              <tr><td>100</td><td>100</td><td>100,000</td><td>3.00</td><td>0.0124</td><td>1.196</td><td>Far-IR</td></tr>
+              <tr><td>400</td><td>25.0</td><td>25,000</td><td>12.0</td><td>0.0496</td><td>4.784</td><td>MIR lower limit</td></tr>
+              <tr><td>667</td><td>15.0</td><td>15,000</td><td>20.0</td><td>0.0827</td><td>7.978</td><td>MIR (CO₂ bend)</td></tr>
+              <tr><td>1000</td><td>10.0</td><td>10,000</td><td>30.0</td><td>0.124</td><td>11.96</td><td>MIR (fingerprint)</td></tr>
+              <tr><td>1500</td><td>6.67</td><td>6,667</td><td>45.0</td><td>0.186</td><td>17.94</td><td>MIR (fingerprint edge)</td></tr>
+              <tr><td>1700</td><td>5.88</td><td>5,882</td><td>51.0</td><td>0.211</td><td>20.33</td><td>MIR (C=O region)</td></tr>
+              <tr><td>2000</td><td>5.00</td><td>5,000</td><td>60.0</td><td>0.248</td><td>23.92</td><td>MIR (triple bond region)</td></tr>
+              <tr><td>2349</td><td>4.26</td><td>4,257</td><td>70.4</td><td>0.291</td><td>28.10</td><td>MIR (CO₂ stretch)</td></tr>
+              <tr><td>2900</td><td>3.45</td><td>3,448</td><td>86.9</td><td>0.360</td><td>34.68</td><td>MIR (C-H stretch)</td></tr>
+              <tr><td>3400</td><td>2.94</td><td>2,941</td><td>101.9</td><td>0.421</td><td>40.66</td><td>MIR (O-H stretch)</td></tr>
+              <tr><td>4000</td><td>2.50</td><td>2,500</td><td>120.0</td><td>0.496</td><td>47.84</td><td>MIR upper limit</td></tr>
+              <tr><td>5000</td><td>2.00</td><td>2,000</td><td>149.9</td><td>0.620</td><td>59.80</td><td>NIR</td></tr>
+              <tr><td>8000</td><td>1.25</td><td>1,250</td><td>239.8</td><td>0.992</td><td>95.68</td><td>NIR</td></tr>
+              <tr><td>10,000</td><td>1.00</td><td>1,000</td><td>299.8</td><td>1.240</td><td>119.6</td><td>NIR / Vis boundary</td></tr>
+              <tr><td>15,000</td><td>0.667</td><td>667</td><td>449.7</td><td>1.860</td><td>179.4</td><td>Visible (red)</td></tr>
+              <tr><td>20,000</td><td>0.500</td><td>500</td><td>599.6</td><td>2.480</td><td>239.2</td><td>Visible (green)</td></tr>
+              <tr><td>25,000</td><td>0.400</td><td>400</td><td>749.5</td><td>3.100</td><td>299.0</td><td>Visible (violet) / UV edge</td></tr>
+              <tr><td>33,333</td><td>0.300</td><td>300</td><td>999.3</td><td>4.133</td><td>398.7</td><td>UV</td></tr>
+              <tr><td>50,000</td><td>0.200</td><td>200</td><td>1499</td><td>6.199</td><td>598.0</td><td>Deep UV</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>This table highlights several useful mental benchmarks: 1000 cm⁻¹ equals exactly 10 um wavelength, 10,000 cm⁻¹ equals 1 um, and 25,000 cm⁻¹ equals 400 nm (the violet edge of visible light). The CO₂ asymmetric stretch at 2349 cm⁻¹ (4.26 um) and the O-H stretch near 3400 cm⁻¹ (2.94 um) are two of the most commonly encountered peaks in FTIR spectroscopy and serve as useful calibration points.</p>
+      </section>
+
+      <section class="content-section">
+        <h2>Summary</h2>
+        <p>Key points about wavenumber and wavelength conversion:</p>
+
+        <ul>
+          <li><strong>Wavenumber (cm⁻¹)</strong> is the reciprocal of wavelength: ν̃ = 1/λ</li>
+          <li><strong>Direct energy proportionality:</strong> E = hcν̃, making wavenumber ideal for spectroscopy</li>
+          <li><strong>Key conversion:</strong> ν̃ (cm⁻¹) = 10,000 / λ (μm)</li>
+          <li><strong>Mid-IR range:</strong> 400-4000 cm⁻¹ (2.5-25 μm) for fundamental vibrations</li>
+          <li><strong>Angular wavenumber (physics):</strong> k = 2π/λ in rad/m</li>
+          <li><strong>Raman shift:</strong> Reported as cm⁻¹ relative to excitation laser</li>
+        </ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">How do I convert cm⁻¹ to nm?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Use λ (nm) = 10,000,000 / ν̃ (cm⁻¹). For example, 2000 cm⁻¹ converts to 10,000,000 / 2000 = 5000 nm = 5 μm.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Why do spectroscopists prefer wavenumber over wavelength?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Wavenumber is directly proportional to energy (E = hcν̃), making it easier to compare energy differences between transitions. Wavelength is inversely proportional to energy, which complicates energy comparisons.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What's the difference between spectroscopic and angular wavenumber?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Spectroscopic wavenumber (ν̃ = 1/λ) is used in chemistry, measured in cm⁻¹. Angular wavenumber (k = 2π/λ) is used in physics, measured in rad/m. They differ by a factor of 2π and unit conversion.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What wavenumber range corresponds to visible light?<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-answer"><p>Visible light (400-700 nm) corresponds to approximately 14,300-25,000 cm⁻¹. Red light (700 nm) is about 14,300 cm⁻¹; violet light (400 nm) is about 25,000 cm⁻¹.</p></div>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </div></main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/" class="logo"><svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-3 4-6 6-6s4 6 6 6 4-6 6-6"/></svg><span>Wavelength Calculator</span></a><p>Free physics calculator for wavelength, frequency, energy, and wave conversions.</p></div>
+      <div class="footer-nav"><h4>Links</h4><ul><li><a href="/">Calculator</a></li><li><a href="/blog/">Articles</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div class="footer-nav"><h4>Resources</h4><ul><li><a href="/blog/wavelength-formula-explained/">Wavelength Formula</a></li><li><a href="/blog/de-broglie-wavelength-equation/">De Broglie Equation</a></li><li><a href="/blog/electromagnetic-spectrum-wavelengths/">EM Spectrum</a></li></ul></div>
+      <div class="footer-nav"><h4>Legal</h4><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025-2026 Wavelength Calculator. All rights reserved.</p></div>
+  </div></footer>
+  <script src="/assets/js/calculator.js"></script>
+</body>
+</html>
